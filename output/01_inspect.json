@@ -1,0 +1,3552 @@
+{
+  "blender_version": "5.2.2 LTS",
+  "filepath": "/Users/yonan/Downloads/Chibi mushroom.blend",
+  "scene": {
+    "name": "Scene",
+    "fps": 24,
+    "fps_base": 1.0,
+    "frame_start": 1,
+    "frame_end": 250,
+    "unit_scale": 1.0,
+    "engine": "BLENDER_EEVEE",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "collections": [
+    {
+      "name": "Scene Collection",
+      "depth": 0,
+      "objects": [],
+      "children": [
+        "Body",
+        "Hat",
+        "Cape",
+        "Lights_Cameras"
+      ],
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "Body",
+      "depth": 1,
+      "objects": [
+        "Head",
+        "Body",
+        "Leg_L",
+        "Leg_R",
+        "Arm_L",
+        "Arm_R",
+        "Eye_L",
+        "Eye_Highlight_Large_L",
+        "Eye_Highlight_Small_L",
+        "Eye_Highlight_Arc_L",
+        "Eye_R",
+        "Eye_Highlight_Large_R",
+        "Eye_Highlight_Small_R",
+        "Eye_Highlight_Arc_R",
+        "Blush_L",
+        "Blush_R"
+      ],
+      "children": [],
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "Hat",
+      "depth": 1,
+      "objects": [
+        "Hat_Cap",
+        "Hat_Rim",
+        "Hat_Curl",
+        "Hat_Bump",
+        "Hat_Bump_Curl",
+        "Hat_Spot_Large",
+        "Hat_Spot_Medium",
+        "Hat_Spot_Small",
+        "Hat_Front_Patch"
+      ],
+      "children": [],
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "Cape",
+      "depth": 1,
+      "objects": [
+        "Cape",
+        "Cape_Hem_Trim",
+        "Bow_Lobe_L",
+        "Bow_Lobe_R",
+        "Bow_Tail_L",
+        "Bow_Tail_R",
+        "Bow_Button",
+        "Bow_Knot_L",
+        "Bow_Knot_R"
+      ],
+      "children": [],
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "Lights_Cameras",
+      "depth": 1,
+      "objects": [
+        "Key_Light",
+        "Fill_Light",
+        "Rim_Light",
+        "Cam_34",
+        "Cam_Front",
+        "Cam_Side",
+        "Cam_Back"
+      ],
+      "children": [],
+      "hide_viewport": false,
+      "hide_render": false
+    }
+  ],
+  "objects": [
+    {
+      "name": "Arm_L",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        -0.19,
+        0.0,
+        0.58
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.24435,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "dimensions": [
+        0.13106,
+        0.16601,
+        0.23941
+      ],
+      "world_bbox": {
+        "min": [
+          -0.28254,
+          -0.083,
+          0.448
+        ],
+        "max": [
+          -0.09746,
+          0.083,
+          0.712
+        ],
+        "size": [
+          0.18509,
+          0.16601,
+          0.26401
+        ]
+      },
+      "matrix_world_translation": [
+        -0.19,
+        0.0,
+        0.58
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 1
+      },
+      "animation_data": null,
+      "data_name": "Sphere.010",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 1490,
+        "edges": 2976,
+        "polys": 1488,
+        "materials": [
+          "M_Skin"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Arm_R",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        0.19,
+        0.0,
+        0.58
+      ],
+      "rotation_euler": [
+        0.0,
+        0.24435,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "dimensions": [
+        0.13106,
+        0.16601,
+        0.23941
+      ],
+      "world_bbox": {
+        "min": [
+          0.09746,
+          -0.083,
+          0.448
+        ],
+        "max": [
+          0.28254,
+          0.083,
+          0.712
+        ],
+        "size": [
+          0.18509,
+          0.16601,
+          0.26401
+        ]
+      },
+      "matrix_world_translation": [
+        0.19,
+        0.0,
+        0.58
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 1
+      },
+      "animation_data": null,
+      "data_name": "Sphere.011",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 1490,
+        "edges": 2976,
+        "polys": 1488,
+        "materials": [
+          "M_Skin"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Blush_L",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        -0.27,
+        -0.33438,
+        0.875
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "dimensions": [
+        0.13071,
+        0.05783,
+        0.02635
+      ],
+      "world_bbox": {
+        "min": [
+          -0.29088,
+          -0.38599,
+          0.86449
+        ],
+        "max": [
+          -0.16017,
+          -0.32816,
+          0.89084
+        ],
+        "size": [
+          0.13071,
+          0.05783,
+          0.02635
+        ]
+      },
+      "matrix_world_translation": [
+        -0.27,
+        -0.33438,
+        0.875
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 2
+      },
+      "animation_data": null,
+      "data_name": "Sphere.018",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 666,
+        "edges": 1380,
+        "polys": 720,
+        "materials": [
+          "M_Blush"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Blush_R",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        0.17,
+        -0.38799,
+        0.875
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "dimensions": [
+        0.13071,
+        0.05783,
+        0.02635
+      ],
+      "world_bbox": {
+        "min": [
+          0.14912,
+          -0.39422,
+          0.86449
+        ],
+        "max": [
+          0.27983,
+          -0.33638,
+          0.89084
+        ],
+        "size": [
+          0.13071,
+          0.05783,
+          0.02635
+        ]
+      },
+      "matrix_world_translation": [
+        0.17,
+        -0.38799,
+        0.875
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 2
+      },
+      "animation_data": null,
+      "data_name": "Sphere.021",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 666,
+        "edges": 1380,
+        "polys": 720,
+        "materials": [
+          "M_Blush"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Body",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.6
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "dimensions": [
+        0.39663,
+        0.35793,
+        0.55124
+      ],
+      "world_bbox": {
+        "min": [
+          -0.19831,
+          -0.17896,
+          0.32438
+        ],
+        "max": [
+          0.19831,
+          0.17896,
+          0.87562
+        ],
+        "size": [
+          0.39662,
+          0.35793,
+          0.55124
+        ]
+      },
+      "matrix_world_translation": [
+        0.0,
+        0.0,
+        0.6
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 1
+      },
+      "animation_data": null,
+      "data_name": "Sphere.001",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 24194,
+        "edges": 48384,
+        "polys": 24192,
+        "materials": [
+          "M_Skin"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Bow_Button",
+      "type": "MESH",
+      "parent": "Body",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Cape"
+      ],
+      "location": [
+        0.0,
+        -0.325,
+        0.68
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.052,
+        0.052,
+        0.052
+      ],
+      "dimensions": [
+        0.09087,
+        0.09087,
+        0.09222
+      ],
+      "world_bbox": {
+        "min": [
+          -0.04543,
+          -0.33451,
+          0.62505
+        ],
+        "max": [
+          0.04543,
+          -0.24364,
+          0.71727
+        ],
+        "size": [
+          0.09087,
+          0.09087,
+          0.09222
+        ]
+      },
+      "matrix_world_translation": [
+        0.0,
+        -0.28908,
+        0.67116
+      ],
+      "matrix_world_scale": [
+        0.04625,
+        0.04625,
+        0.04625
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 5
+      },
+      "animation_data": null,
+      "data_name": "Sphere.033",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 1490,
+        "edges": 2976,
+        "polys": 1488,
+        "materials": [
+          "M_Cream"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Bow_Knot_L",
+      "type": "MESH",
+      "parent": "Body",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Cape"
+      ],
+      "location": [
+        -0.09,
+        0.36,
+        0.73
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.075,
+        0.045,
+        0.075
+      ],
+      "dimensions": [
+        0.13106,
+        0.07864,
+        0.13301
+      ],
+      "world_bbox": {
+        "min": [
+          -0.14558,
+          0.28089,
+          0.64913
+        ],
+        "max": [
+          -0.01452,
+          0.35953,
+          0.78214
+        ],
+        "size": [
+          0.13106,
+          0.07864,
+          0.13301
+        ]
+      },
+      "matrix_world_translation": [
+        -0.08005,
+        0.32021,
+        0.71563
+      ],
+      "matrix_world_scale": [
+        0.06671,
+        0.04003,
+        0.06671
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 5
+      },
+      "animation_data": null,
+      "data_name": "Sphere.034",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 1490,
+        "edges": 2976,
+        "polys": 1488,
+        "materials": [
+          "M_Red"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Bow_Knot_R",
+      "type": "MESH",
+      "parent": "Body",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Cape"
+      ],
+      "location": [
+        0.09,
+        0.36,
+        0.73
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.075,
+        0.045,
+        0.075
+      ],
+      "dimensions": [
+        0.13106,
+        0.07864,
+        0.13301
+      ],
+      "world_bbox": {
+        "min": [
+          0.01452,
+          0.28089,
+          0.64913
+        ],
+        "max": [
+          0.14558,
+          0.35953,
+          0.78214
+        ],
+        "size": [
+          0.13106,
+          0.07864,
+          0.13301
+        ]
+      },
+      "matrix_world_translation": [
+        0.08005,
+        0.32021,
+        0.71563
+      ],
+      "matrix_world_scale": [
+        0.06671,
+        0.04003,
+        0.06671
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 5
+      },
+      "animation_data": null,
+      "data_name": "Sphere.035",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 1490,
+        "edges": 2976,
+        "polys": 1488,
+        "materials": [
+          "M_Red"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Bow_Lobe_L",
+      "type": "MESH",
+      "parent": "Body",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Cape"
+      ],
+      "location": [
+        -0.14,
+        -0.3,
+        0.67
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.20944
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.13,
+        0.035,
+        0.085
+      ],
+      "dimensions": [
+        0.22717,
+        0.06116,
+        0.15074
+      ],
+      "world_bbox": {
+        "min": [
+          -0.24199,
+          -0.32037,
+          0.58689
+        ],
+        "max": [
+          -0.00706,
+          -0.21331,
+          0.73763
+        ],
+        "size": [
+          0.23492,
+          0.10706,
+          0.15074
+        ]
+      },
+      "matrix_world_translation": [
+        -0.12453,
+        -0.26684,
+        0.66226
+      ],
+      "matrix_world_scale": [
+        0.11563,
+        0.03113,
+        0.07561
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 5
+      },
+      "animation_data": null,
+      "data_name": "Sphere.029",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 1490,
+        "edges": 2976,
+        "polys": 1488,
+        "materials": [
+          "M_Red"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Bow_Lobe_R",
+      "type": "MESH",
+      "parent": "Body",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Cape"
+      ],
+      "location": [
+        0.14,
+        -0.3,
+        0.67
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -0.20944
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.13,
+        0.035,
+        0.085
+      ],
+      "dimensions": [
+        0.22717,
+        0.06116,
+        0.15074
+      ],
+      "world_bbox": {
+        "min": [
+          0.00706,
+          -0.32037,
+          0.58689
+        ],
+        "max": [
+          0.24199,
+          -0.21331,
+          0.73763
+        ],
+        "size": [
+          0.23492,
+          0.10706,
+          0.15074
+        ]
+      },
+      "matrix_world_translation": [
+        0.12453,
+        -0.26684,
+        0.66226
+      ],
+      "matrix_world_scale": [
+        0.11563,
+        0.03113,
+        0.07561
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 5
+      },
+      "animation_data": null,
+      "data_name": "Sphere.030",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 1490,
+        "edges": 2976,
+        "polys": 1488,
+        "materials": [
+          "M_Red"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Bow_Tail_L",
+      "type": "MESH",
+      "parent": "Body",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Cape"
+      ],
+      "location": [
+        -0.075,
+        -0.29,
+        0.6
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.27925,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.045,
+        0.025,
+        0.1
+      ],
+      "dimensions": [
+        0.07864,
+        0.04369,
+        0.17734
+      ],
+      "world_bbox": {
+        "min": [
+          -0.12895,
+          -0.27979,
+          0.50393
+        ],
+        "max": [
+          -0.00447,
+          -0.2361,
+          0.69607
+        ],
+        "size": [
+          0.12447,
+          0.04369,
+          0.19215
+        ]
+      },
+      "matrix_world_translation": [
+        -0.06671,
+        -0.25795,
+        0.6
+      ],
+      "matrix_world_scale": [
+        0.04003,
+        0.02224,
+        0.08895
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 5
+      },
+      "animation_data": null,
+      "data_name": "Sphere.031",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 1490,
+        "edges": 2976,
+        "polys": 1488,
+        "materials": [
+          "M_Red"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Bow_Tail_R",
+      "type": "MESH",
+      "parent": "Body",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Cape"
+      ],
+      "location": [
+        0.075,
+        -0.29,
+        0.6
+      ],
+      "rotation_euler": [
+        0.0,
+        0.27925,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.045,
+        -0.005,
+        0.1
+      ],
+      "dimensions": [
+        0.07864,
+        0.00874,
+        0.17734
+      ],
+      "world_bbox": {
+        "min": [
+          0.00447,
+          -0.26232,
+          0.50393
+        ],
+        "max": [
+          0.12895,
+          -0.25358,
+          0.69607
+        ],
+        "size": [
+          0.12447,
+          0.00874,
+          0.19215
+        ]
+      },
+      "matrix_world_translation": [
+        0.06671,
+        -0.25795,
+        0.6
+      ],
+      "matrix_world_scale": [
+        -0.04003,
+        -0.00445,
+        -0.08895
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 5
+      },
+      "animation_data": null,
+      "data_name": "Sphere.032",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 1490,
+        "edges": 2976,
+        "polys": 1488,
+        "materials": [
+          "M_Red"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Cam_34",
+      "type": "CAMERA",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Lights_Cameras"
+      ],
+      "location": [
+        6.15189,
+        -8.60699,
+        3.91944
+      ],
+      "rotation_euler": [
+        1.31441,
+        0.0,
+        0.61073
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_bbox": {
+        "min": [
+          6.15189,
+          -8.60699,
+          3.91944
+        ],
+        "max": [
+          6.15189,
+          -8.60699,
+          3.91944
+        ],
+        "size": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "matrix_world_translation": [
+        6.15189,
+        -8.60699,
+        3.91944
+      ],
+      "matrix_world_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {},
+      "animation_data": null,
+      "data_name": "Cam_34",
+      "local_transform_identity": false
+    },
+    {
+      "name": "Cam_Back",
+      "type": "CAMERA",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Lights_Cameras"
+      ],
+      "location": [
+        0.05,
+        11.11,
+        1.13
+      ],
+      "rotation_euler": [
+        1.5708,
+        -0.0,
+        3.14159
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_bbox": {
+        "min": [
+          0.05,
+          11.11,
+          1.13
+        ],
+        "max": [
+          0.05,
+          11.11,
+          1.13
+        ],
+        "size": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "matrix_world_translation": [
+        0.05,
+        11.11,
+        1.13
+      ],
+      "matrix_world_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {},
+      "animation_data": null,
+      "data_name": "Cam_Back",
+      "local_transform_identity": false
+    },
+    {
+      "name": "Cam_Front",
+      "type": "CAMERA",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Lights_Cameras"
+      ],
+      "location": [
+        0.05,
+        -10.89,
+        1.13
+      ],
+      "rotation_euler": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_bbox": {
+        "min": [
+          0.05,
+          -10.89,
+          1.13
+        ],
+        "max": [
+          0.05,
+          -10.89,
+          1.13
+        ],
+        "size": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "matrix_world_translation": [
+        0.05,
+        -10.89,
+        1.13
+      ],
+      "matrix_world_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {},
+      "animation_data": null,
+      "data_name": "Cam_Front",
+      "local_transform_identity": false
+    },
+    {
+      "name": "Cam_Side",
+      "type": "CAMERA",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Lights_Cameras"
+      ],
+      "location": [
+        11.05,
+        0.11,
+        1.13
+      ],
+      "rotation_euler": [
+        1.5708,
+        -0.0,
+        1.5708
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_bbox": {
+        "min": [
+          11.05,
+          0.11,
+          1.13
+        ],
+        "max": [
+          11.05,
+          0.11,
+          1.13
+        ],
+        "size": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "matrix_world_translation": [
+        11.05,
+        0.11,
+        1.13
+      ],
+      "matrix_world_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {},
+      "animation_data": null,
+      "data_name": "Cam_Side",
+      "local_transform_identity": false
+    },
+    {
+      "name": "Cape",
+      "type": "MESH",
+      "parent": "Body",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Cape"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        -0.2
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        1.09705,
+        0.95849,
+        0.54162
+      ],
+      "world_bbox": {
+        "min": [
+          -0.54869,
+          -0.43365,
+          0.21409
+        ],
+        "max": [
+          0.54836,
+          0.52484,
+          0.7557
+        ],
+        "size": [
+          1.09705,
+          0.95849,
+          0.54162
+        ]
+      },
+      "matrix_world_translation": [
+        0.0,
+        0.0,
+        -0.11158
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 5
+      },
+      "animation_data": null,
+      "data_name": "Cape_mesh",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 672,
+        "edges": 1340,
+        "polys": 670,
+        "materials": [
+          "M_Red",
+          "M_RedDark"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Cape_Hem_Trim",
+      "type": "MESH",
+      "parent": "Body",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Cape"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        -0.2
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        1.12858,
+        0.98784,
+        0.14146
+      ],
+      "world_bbox": {
+        "min": [
+          -0.56441,
+          -0.44743,
+          0.19266
+        ],
+        "max": [
+          0.56416,
+          0.54042,
+          0.33412
+        ],
+        "size": [
+          1.12858,
+          0.98784,
+          0.14146
+        ]
+      },
+      "matrix_world_translation": [
+        0.0,
+        0.0,
+        -0.11158
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 5
+      },
+      "animation_data": null,
+      "data_name": "Cape_Hem_Trim_curve",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 580,
+        "edges": 1144,
+        "polys": 566,
+        "materials": [
+          "M_Cream"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Eye_Highlight_Arc_L",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        -0.02197,
+        0.03445,
+        0.06356
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "dimensions": [
+        0.12609,
+        0.01346,
+        0.05279
+      ],
+      "world_bbox": {
+        "min": [
+          -0.2807,
+          -0.42786,
+          0.89967
+        ],
+        "max": [
+          -0.15461,
+          -0.41439,
+          0.95245
+        ],
+        "size": [
+          0.12609,
+          0.01346,
+          0.05279
+        ]
+      },
+      "matrix_world_translation": [
+        -0.02197,
+        0.03445,
+        0.06356
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 2
+      },
+      "animation_data": null,
+      "data_name": "Eye_Highlight_Arc_L_mesh",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 60,
+        "edges": 116,
+        "polys": 58,
+        "materials": [
+          "M_White"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Eye_Highlight_Arc_R",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        0.02031,
+        0.02289,
+        0.06841
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "dimensions": [
+        0.12609,
+        0.01346,
+        0.05279
+      ],
+      "world_bbox": {
+        "min": [
+          0.15295,
+          -0.43942,
+          0.90452
+        ],
+        "max": [
+          0.27904,
+          -0.42595,
+          0.9573
+        ],
+        "size": [
+          0.12609,
+          0.01346,
+          0.05279
+        ]
+      },
+      "matrix_world_translation": [
+        0.02031,
+        0.02289,
+        0.06841
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 2
+      },
+      "animation_data": null,
+      "data_name": "Eye_Highlight_Arc_R_mesh",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 60,
+        "edges": 116,
+        "polys": 58,
+        "materials": [
+          "M_White"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Eye_Highlight_Large_L",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        -0.25,
+        -0.45012,
+        1.065
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.02668,
+        0.00712,
+        0.03736
+      ],
+      "dimensions": [
+        0.05281,
+        0.01408,
+        0.0746
+      ],
+      "world_bbox": {
+        "min": [
+          -0.2764,
+          -0.45716,
+          1.0277
+        ],
+        "max": [
+          -0.2236,
+          -0.44308,
+          1.1023
+        ],
+        "size": [
+          0.05281,
+          0.01408,
+          0.0746
+        ]
+      },
+      "matrix_world_translation": [
+        -0.25,
+        -0.45012,
+        1.065
+      ],
+      "matrix_world_scale": [
+        0.02668,
+        0.00712,
+        0.03736
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 2
+      },
+      "animation_data": null,
+      "data_name": "Sphere.013",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 2498,
+        "edges": 4992,
+        "polys": 2496,
+        "materials": [
+          "M_White"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Eye_Highlight_Large_R",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        0.19,
+        -0.45012,
+        1.065
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.02668,
+        0.00712,
+        0.03736
+      ],
+      "dimensions": [
+        0.05281,
+        0.01408,
+        0.0746
+      ],
+      "world_bbox": {
+        "min": [
+          0.1636,
+          -0.45716,
+          1.0277
+        ],
+        "max": [
+          0.2164,
+          -0.44308,
+          1.1023
+        ],
+        "size": [
+          0.05281,
+          0.01408,
+          0.0746
+        ]
+      },
+      "matrix_world_translation": [
+        0.19,
+        -0.45012,
+        1.065
+      ],
+      "matrix_world_scale": [
+        0.02668,
+        0.00712,
+        0.03736
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 2
+      },
+      "animation_data": null,
+      "data_name": "Sphere.016",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 2498,
+        "edges": 4992,
+        "polys": 2496,
+        "materials": [
+          "M_White"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Eye_Highlight_Small_L",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        -0.185,
+        -0.45893,
+        0.975
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.01423,
+        0.00534,
+        0.01779
+      ],
+      "dimensions": [
+        0.02816,
+        0.01056,
+        0.03552
+      ],
+      "world_bbox": {
+        "min": [
+          -0.19908,
+          -0.46421,
+          0.95724
+        ],
+        "max": [
+          -0.17092,
+          -0.45365,
+          0.99276
+        ],
+        "size": [
+          0.02816,
+          0.01056,
+          0.03552
+        ]
+      },
+      "matrix_world_translation": [
+        -0.185,
+        -0.45893,
+        0.975
+      ],
+      "matrix_world_scale": [
+        0.01423,
+        0.00534,
+        0.01779
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 2
+      },
+      "animation_data": null,
+      "data_name": "Sphere.014",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 2498,
+        "edges": 4992,
+        "polys": 2496,
+        "materials": [
+          "M_White"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Eye_Highlight_Small_R",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        0.255,
+        -0.45893,
+        0.975
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.01423,
+        0.00534,
+        0.01779
+      ],
+      "dimensions": [
+        0.02816,
+        0.01056,
+        0.03552
+      ],
+      "world_bbox": {
+        "min": [
+          0.24092,
+          -0.46421,
+          0.95724
+        ],
+        "max": [
+          0.26908,
+          -0.45365,
+          0.99276
+        ],
+        "size": [
+          0.02816,
+          0.01056,
+          0.03552
+        ]
+      },
+      "matrix_world_translation": [
+        0.255,
+        -0.45893,
+        0.975
+      ],
+      "matrix_world_scale": [
+        0.01423,
+        0.00534,
+        0.01779
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 2
+      },
+      "animation_data": null,
+      "data_name": "Sphere.017",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 2498,
+        "edges": 4992,
+        "polys": 2496,
+        "materials": [
+          "M_White"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Eye_L",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        -0.22,
+        -0.425,
+        1.02
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.07561,
+        0.04003,
+        0.11563
+      ],
+      "dimensions": [
+        0.14963,
+        0.07921,
+        0.2309
+      ],
+      "world_bbox": {
+        "min": [
+          -0.29481,
+          -0.46461,
+          0.90455
+        ],
+        "max": [
+          -0.14519,
+          -0.38539,
+          1.13545
+        ],
+        "size": [
+          0.14963,
+          0.07921,
+          0.2309
+        ]
+      },
+      "matrix_world_translation": [
+        -0.22,
+        -0.425,
+        1.02
+      ],
+      "matrix_world_scale": [
+        0.07561,
+        0.04003,
+        0.11563
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 2
+      },
+      "animation_data": null,
+      "data_name": "Sphere.012",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 9986,
+        "edges": 19968,
+        "polys": 9984,
+        "materials": [
+          "M_EyeBrown"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Eye_R",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        0.22,
+        -0.425,
+        1.02
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.07561,
+        0.04003,
+        0.11563
+      ],
+      "dimensions": [
+        0.14963,
+        0.07921,
+        0.2309
+      ],
+      "world_bbox": {
+        "min": [
+          0.14519,
+          -0.46461,
+          0.90455
+        ],
+        "max": [
+          0.29481,
+          -0.38539,
+          1.13545
+        ],
+        "size": [
+          0.14963,
+          0.07921,
+          0.2309
+        ]
+      },
+      "matrix_world_translation": [
+        0.22,
+        -0.425,
+        1.02
+      ],
+      "matrix_world_scale": [
+        0.07561,
+        0.04003,
+        0.11563
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 2
+      },
+      "animation_data": null,
+      "data_name": "Sphere.015",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 9986,
+        "edges": 19968,
+        "polys": 9984,
+        "materials": [
+          "M_EyeBrown"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Fill_Light",
+      "type": "LIGHT",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Lights_Cameras"
+      ],
+      "location": [
+        4.0,
+        -2.0,
+        2.5
+      ],
+      "rotation_euler": [
+        1.27391,
+        0.0,
+        1.08018
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_bbox": {
+        "min": [
+          4.0,
+          -2.0,
+          2.5
+        ],
+        "max": [
+          4.0,
+          -2.0,
+          2.5
+        ],
+        "size": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "matrix_world_translation": [
+        4.0,
+        -2.0,
+        2.5
+      ],
+      "matrix_world_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {},
+      "animation_data": null,
+      "data_name": "Fill_Light",
+      "local_transform_identity": false
+    },
+    {
+      "name": "Hat_Bump",
+      "type": "MESH",
+      "parent": "Head",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Hat"
+      ],
+      "location": [
+        -0.5,
+        -0.02,
+        1.42
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.15727,
+        0.15727,
+        0.15961
+      ],
+      "world_bbox": {
+        "min": [
+          -0.52337,
+          -0.09643,
+          1.30814
+        ],
+        "max": [
+          -0.3661,
+          0.06085,
+          1.46775
+        ],
+        "size": [
+          0.15727,
+          0.15727,
+          0.15961
+        ]
+      },
+      "matrix_world_translation": [
+        -0.44474,
+        -0.01779,
+        1.38795
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 4
+      },
+      "animation_data": null,
+      "data_name": "Sphere.028",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 1490,
+        "edges": 2976,
+        "polys": 1488,
+        "materials": [
+          "M_Red"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Hat_Bump_Curl",
+      "type": "MESH",
+      "parent": "Head",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Hat"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.23819,
+        0.07648,
+        0.16488
+      ],
+      "world_bbox": {
+        "min": [
+          -0.65772,
+          -0.05603,
+          1.32354
+        ],
+        "max": [
+          -0.41954,
+          0.02045,
+          1.48842
+        ],
+        "size": [
+          0.23819,
+          0.07648,
+          0.16488
+        ]
+      },
+      "matrix_world_translation": [
+        0.0,
+        0.0,
+        0.1249
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 4
+      },
+      "animation_data": null,
+      "data_name": "Hat_Bump_Curl_curve",
+      "local_transform_identity": true,
+      "mesh": {
+        "verts": 5870,
+        "edges": 11688,
+        "polys": 5820,
+        "materials": [
+          "M_Red"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Hat_Cap",
+      "type": "MESH",
+      "parent": "Head",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Hat"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        1.54622,
+        1.54278,
+        0.68859
+      ],
+      "world_bbox": {
+        "min": [
+          -0.75067,
+          -0.75387,
+          1.16793
+        ],
+        "max": [
+          0.79555,
+          0.78891,
+          1.85652
+        ],
+        "size": [
+          1.54622,
+          1.54278,
+          0.68859
+        ]
+      },
+      "matrix_world_translation": [
+        0.0,
+        0.0,
+        0.1249
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 3
+      },
+      "animation_data": null,
+      "data_name": "Hat_Cap_mesh_v2",
+      "local_transform_identity": true,
+      "mesh": {
+        "verts": 8402,
+        "edges": 16800,
+        "polys": 8400,
+        "materials": [
+          "M_Red"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Hat_Curl",
+      "type": "MESH",
+      "parent": "Head",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Hat"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.20521,
+        0.64239,
+        0.38046
+      ],
+      "world_bbox": {
+        "min": [
+          -0.10261,
+          -0.08851,
+          1.74504
+        ],
+        "max": [
+          0.10261,
+          0.55389,
+          2.1255
+        ],
+        "size": [
+          0.20521,
+          0.64239,
+          0.38046
+        ]
+      },
+      "matrix_world_translation": [
+        0.0,
+        0.0,
+        0.1249
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 4
+      },
+      "animation_data": null,
+      "data_name": "Hat_Curl_curve",
+      "local_transform_identity": true,
+      "mesh": {
+        "verts": 9326,
+        "edges": 18600,
+        "polys": 9276,
+        "materials": [
+          "M_Red"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Hat_Front_Patch",
+      "type": "MESH",
+      "parent": "Head",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Hat"
+      ],
+      "location": [
+        0.0,
+        -0.70563,
+        1.26904
+      ],
+      "rotation_euler": [
+        0.4869,
+        -0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.30289,
+        0.23987,
+        0.02805
+      ],
+      "world_bbox": {
+        "min": [
+          -0.15172,
+          -0.75353,
+          1.18184
+        ],
+        "max": [
+          0.15116,
+          -0.52842,
+          1.31886
+        ],
+        "size": [
+          0.30289,
+          0.22511,
+          0.13702
+        ]
+      },
+      "matrix_world_translation": [
+        0.0,
+        -0.62764,
+        1.25367
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 4
+      },
+      "animation_data": null,
+      "data_name": "Hat_Front_Patch_mesh",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 32,
+        "edges": 75,
+        "polys": 45,
+        "materials": [
+          "M_Cream"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Hat_Rim",
+      "type": "MESH",
+      "parent": "Head",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Hat"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        1.65274,
+        1.64922,
+        0.16628
+      ],
+      "world_bbox": {
+        "min": [
+          -0.80316,
+          -0.80648,
+          1.13358
+        ],
+        "max": [
+          0.84958,
+          0.84274,
+          1.29987
+        ],
+        "size": [
+          1.65274,
+          1.64922,
+          0.16628
+        ]
+      },
+      "matrix_world_translation": [
+        0.0,
+        0.0,
+        0.1249
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 3
+      },
+      "animation_data": null,
+      "data_name": "Hat_Rim_mesh",
+      "local_transform_identity": true,
+      "mesh": {
+        "verts": 1920,
+        "edges": 3840,
+        "polys": 1920,
+        "materials": [
+          "M_Cream"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Hat_Spot_Large",
+      "type": "MESH",
+      "parent": "Head",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Hat"
+      ],
+      "location": [
+        0.0,
+        -0.44279,
+        1.50265
+      ],
+      "rotation_euler": [
+        0.81396,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.22991,
+        0.28437,
+        0.02467
+      ],
+      "world_bbox": {
+        "min": [
+          -0.11489,
+          -0.50113,
+          1.34936
+        ],
+        "max": [
+          0.11503,
+          -0.28794,
+          1.57304
+        ],
+        "size": [
+          0.22991,
+          0.21319,
+          0.22368
+        ]
+      },
+      "matrix_world_translation": [
+        0.0,
+        -0.39385,
+        1.46146
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 4
+      },
+      "animation_data": null,
+      "data_name": "Hat_Spot_Large_mesh",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 50,
+        "edges": 120,
+        "polys": 72,
+        "materials": [
+          "M_Cream"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Hat_Spot_Medium",
+      "type": "MESH",
+      "parent": "Head",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Hat"
+      ],
+      "location": [
+        0.23302,
+        -0.23302,
+        1.65866
+      ],
+      "rotation_euler": [
+        0.93429,
+        0.0,
+        0.7854
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.15729,
+        0.19576,
+        0.02117
+      ],
+      "world_bbox": {
+        "min": [
+          0.10223,
+          -0.30789,
+          1.5129
+        ],
+        "max": [
+          0.30777,
+          -0.10235,
+          1.68291
+        ],
+        "size": [
+          0.20554,
+          0.20554,
+          0.17001
+        ]
+      },
+      "matrix_world_translation": [
+        0.20726,
+        -0.20726,
+        1.60023
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 4
+      },
+      "animation_data": null,
+      "data_name": "Hat_Spot_Medium_mesh",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 50,
+        "edges": 120,
+        "polys": 72,
+        "materials": [
+          "M_Cream"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Hat_Spot_Small",
+      "type": "MESH",
+      "parent": "Head",
+      "parent_type": "OBJECT",
+      "collections": [
+        "Hat"
+      ],
+      "location": [
+        -0.42054,
+        -0.42054,
+        1.39012
+      ],
+      "rotation_euler": [
+        0.66829,
+        0.0,
+        -0.7854
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.10558,
+        0.14363,
+        0.02106
+      ],
+      "world_bbox": {
+        "min": [
+          -0.4532,
+          -0.45334,
+          1.30407
+        ],
+        "max": [
+          -0.28961,
+          -0.28974,
+          1.4096
+        ],
+        "size": [
+          0.1636,
+          0.1636,
+          0.10553
+        ]
+      },
+      "matrix_world_translation": [
+        -0.37406,
+        -0.37406,
+        1.36137
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": false,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 4
+      },
+      "animation_data": null,
+      "data_name": "Hat_Spot_Small_mesh",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 50,
+        "edges": 120,
+        "polys": 72,
+        "materials": [
+          "M_Cream"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Head",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        1.13
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "dimensions": [
+        0.97406,
+        0.97406,
+        0.978
+      ],
+      "world_bbox": {
+        "min": [
+          -0.48703,
+          -0.48703,
+          0.641
+        ],
+        "max": [
+          0.48703,
+          0.48703,
+          1.619
+        ],
+        "size": [
+          0.97406,
+          0.97406,
+          0.978
+        ]
+      },
+      "matrix_world_translation": [
+        0.0,
+        0.0,
+        1.13
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 1
+      },
+      "animation_data": null,
+      "data_name": "Sphere",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 24194,
+        "edges": 48384,
+        "polys": 24192,
+        "materials": [
+          "M_Skin"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Key_Light",
+      "type": "LIGHT",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Lights_Cameras"
+      ],
+      "location": [
+        -3.5,
+        -4.5,
+        4.5
+      ],
+      "rotation_euler": [
+        1.04582,
+        -0.0,
+        -0.65622
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_bbox": {
+        "min": [
+          -3.5,
+          -4.5,
+          4.5
+        ],
+        "max": [
+          -3.5,
+          -4.5,
+          4.5
+        ],
+        "size": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "matrix_world_translation": [
+        -3.5,
+        -4.5,
+        4.5
+      ],
+      "matrix_world_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {},
+      "animation_data": null,
+      "data_name": "Key_Light",
+      "local_transform_identity": false
+    },
+    {
+      "name": "Leg_L",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        -0.14,
+        0.0,
+        0.25
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "dimensions": [
+        0.22884,
+        0.29925,
+        0.29764
+      ],
+      "world_bbox": {
+        "min": [
+          -0.25442,
+          -0.18965,
+          0.09445
+        ],
+        "max": [
+          -0.02558,
+          0.1096,
+          0.39209
+        ],
+        "size": [
+          0.22884,
+          0.29925,
+          0.29764
+        ]
+      },
+      "matrix_world_translation": [
+        -0.14,
+        0.0,
+        0.25
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 1
+      },
+      "animation_data": null,
+      "data_name": "Sphere.002",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 4996,
+        "edges": 9984,
+        "polys": 4992,
+        "materials": [
+          "M_Skin"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Leg_R",
+      "type": "MESH",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Body"
+      ],
+      "location": [
+        0.14,
+        0.0,
+        0.25
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "dimensions": [
+        0.22884,
+        0.29925,
+        0.29764
+      ],
+      "world_bbox": {
+        "min": [
+          0.02558,
+          -0.18965,
+          0.09445
+        ],
+        "max": [
+          0.25442,
+          0.1096,
+          0.39209
+        ],
+        "size": [
+          0.22884,
+          0.29925,
+          0.29764
+        ]
+      },
+      "matrix_world_translation": [
+        0.14,
+        0.0,
+        0.25
+      ],
+      "matrix_world_scale": [
+        0.88947,
+        0.88947,
+        0.88947
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {
+        "build_stage": 1
+      },
+      "animation_data": null,
+      "data_name": "Sphere.006",
+      "local_transform_identity": false,
+      "mesh": {
+        "verts": 4996,
+        "edges": 9984,
+        "polys": 4992,
+        "materials": [
+          "M_Skin"
+        ],
+        "vertex_groups": [],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "color_attributes": [],
+        "shape_keys": [],
+        "has_custom_normals": false
+      }
+    },
+    {
+      "name": "Rim_Light",
+      "type": "LIGHT",
+      "parent": null,
+      "parent_type": null,
+      "collections": [
+        "Lights_Cameras"
+      ],
+      "location": [
+        0.0,
+        4.0,
+        3.8
+      ],
+      "rotation_euler": [
+        0.96931,
+        -0.0,
+        -3.12874
+      ],
+      "rotation_mode": "XYZ",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_bbox": {
+        "min": [
+          0.0,
+          4.0,
+          3.8
+        ],
+        "max": [
+          0.0,
+          4.0,
+          3.8
+        ],
+        "size": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "matrix_world_translation": [
+        0.0,
+        4.0,
+        3.8
+      ],
+      "matrix_world_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse_is_identity": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "visible_get": true,
+      "modifiers": [],
+      "custom_properties": {},
+      "animation_data": null,
+      "data_name": "Rim_Light",
+      "local_transform_identity": false
+    }
+  ],
+  "armatures": [],
+  "actions": [],
+  "materials": [
+    {
+      "name": "M_Blush",
+      "users": 2,
+      "use_nodes": true,
+      "node_types": [
+        "BSDF_PRINCIPLED",
+        "BUMP",
+        "OUTPUT_MATERIAL",
+        "TEX_COORD",
+        "TEX_NOISE"
+      ],
+      "base_color": [
+        0.5395,
+        0.0908,
+        0.117,
+        1.0
+      ],
+      "roughness": 0.58,
+      "subsurface": 0.07,
+      "alpha_mode": "DITHERED"
+    },
+    {
+      "name": "M_Cream",
+      "users": 7,
+      "use_nodes": true,
+      "node_types": [
+        "BSDF_PRINCIPLED",
+        "BUMP",
+        "OUTPUT_MATERIAL",
+        "TEX_COORD",
+        "TEX_NOISE"
+      ],
+      "base_color": [
+        0.8632,
+        0.7682,
+        0.6172,
+        1.0
+      ],
+      "roughness": 0.55,
+      "subsurface": 0.09,
+      "alpha_mode": "DITHERED"
+    },
+    {
+      "name": "M_EyeBrown",
+      "users": 2,
+      "use_nodes": true,
+      "node_types": [
+        "BSDF_PRINCIPLED",
+        "BUMP",
+        "OUTPUT_MATERIAL",
+        "TEX_COORD",
+        "TEX_NOISE"
+      ],
+      "base_color": [
+        0.0437,
+        0.0176,
+        0.0091,
+        1.0
+      ],
+      "roughness": 0.1,
+      "subsurface": 0.02,
+      "alpha_mode": "DITHERED"
+    },
+    {
+      "name": "M_Red",
+      "users": 11,
+      "use_nodes": true,
+      "node_types": [
+        "BSDF_PRINCIPLED",
+        "BUMP",
+        "OUTPUT_MATERIAL",
+        "TEX_COORD",
+        "TEX_NOISE"
+      ],
+      "base_color": [
+        0.5271,
+        0.0802,
+        0.1119,
+        1.0
+      ],
+      "roughness": 0.55,
+      "subsurface": 0.08,
+      "alpha_mode": "DITHERED"
+    },
+    {
+      "name": "M_RedDark",
+      "users": 1,
+      "use_nodes": true,
+      "node_types": [
+        "BSDF_PRINCIPLED",
+        "BUMP",
+        "OUTPUT_MATERIAL",
+        "TEX_COORD",
+        "TEX_NOISE"
+      ],
+      "base_color": [
+        0.2705,
+        0.0356,
+        0.0545,
+        1.0
+      ],
+      "roughness": 0.58,
+      "subsurface": 0.07,
+      "alpha_mode": "DITHERED"
+    },
+    {
+      "name": "M_Skin",
+      "users": 6,
+      "use_nodes": true,
+      "node_types": [
+        "BSDF_PRINCIPLED",
+        "BUMP",
+        "OUTPUT_MATERIAL",
+        "TEX_COORD",
+        "TEX_NOISE"
+      ],
+      "base_color": [
+        0.8879,
+        0.8308,
+        0.7231,
+        1.0
+      ],
+      "roughness": 0.55,
+      "subsurface": 0.1,
+      "alpha_mode": "DITHERED"
+    },
+    {
+      "name": "M_White",
+      "users": 6,
+      "use_nodes": true,
+      "node_types": [
+        "BSDF_PRINCIPLED",
+        "BUMP",
+        "OUTPUT_MATERIAL",
+        "TEX_COORD",
+        "TEX_NOISE"
+      ],
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "roughness": 0.12,
+      "subsurface": 0.02,
+      "alpha_mode": "DITHERED"
+    }
+  ],
+  "images": [
+    {
+      "name": "Render Result",
+      "filepath": "",
+      "size": [
+        0,
+        0
+      ],
+      "packed": false
+    },
+    {
+      "name": "Viewer Node",
+      "filepath": "",
+      "size": [
+        256,
+        256
+      ],
+      "packed": false
+    }
+  ],
+  "object_count": 41,
+  "mesh_count": 34,
+  "armature_count": 0
+}

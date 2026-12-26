@@ -1,0 +1,161 @@
+{
+  "fps": 24,
+  "armature": "ARM_ChibiMushroom",
+  "actions": [
+    {
+      "name": "Idle",
+      "display_frames": 60,
+      "action_range": [
+        1.0,
+        61.0
+      ],
+      "fake_user": true
+    },
+    {
+      "name": "Walk",
+      "display_frames": 24,
+      "action_range": [
+        1.0,
+        25.0
+      ],
+      "fake_user": true
+    },
+    {
+      "name": "Run",
+      "display_frames": 16,
+      "action_range": [
+        1.0,
+        17.0
+      ],
+      "fake_user": true
+    },
+    {
+      "name": "Jump",
+      "display_frames": 30,
+      "action_range": [
+        1.0,
+        30.0
+      ],
+      "fake_user": true
+    },
+    {
+      "name": "Wave",
+      "display_frames": 40,
+      "action_range": [
+        1.0,
+        40.0
+      ],
+      "fake_user": true
+    }
+  ],
+  "validation": [
+    {
+      "action": "Idle",
+      "frames": [
+        1,
+        61
+      ],
+      "loop": true,
+      "loop_matrix_error": 0.0,
+      "cap_outer_inside_max": 0,
+      "cap_bad_frames": [],
+      "foot_min_z": 0.0905,
+      "foot_min_frame": 16,
+      "foot_max_of_frame_min_z": 0.1015
+    },
+    {
+      "action": "Walk",
+      "frames": [
+        1,
+        25
+      ],
+      "loop": true,
+      "loop_matrix_error": 0.0,
+      "cap_outer_inside_max": 0,
+      "cap_bad_frames": [],
+      "foot_min_z": 0.0911,
+      "foot_min_frame": 15,
+      "foot_max_of_frame_min_z": 0.098
+    },
+    {
+      "action": "Run",
+      "frames": [
+        1,
+        17
+      ],
+      "loop": true,
+      "loop_matrix_error": 0.0,
+      "cap_outer_inside_max": 0,
+      "cap_bad_frames": [],
+      "foot_min_z": 0.0905,
+      "foot_min_frame": 1,
+      "foot_max_of_frame_min_z": 0.1408
+    },
+    {
+      "action": "Jump",
+      "frames": [
+        1,
+        30
+      ],
+      "loop": false,
+      "loop_matrix_error": null,
+      "cap_outer_inside_max": 0,
+      "cap_bad_frames": [],
+      "foot_min_z": 0.0918,
+      "foot_min_frame": 5,
+      "foot_max_of_frame_min_z": 0.464
+    },
+    {
+      "action": "Wave",
+      "frames": [
+        1,
+        40
+      ],
+      "loop": false,
+      "loop_matrix_error": null,
+      "cap_outer_inside_max": 0,
+      "cap_bad_frames": [],
+      "foot_min_z": 0.0945,
+      "foot_min_frame": 1,
+      "foot_max_of_frame_min_z": 0.1036
+    }
+  ],
+  "nla_tracks": [
+    {
+      "name": "Idle",
+      "mute": false,
+      "strips": [
+        "Idle"
+      ]
+    },
+    {
+      "name": "Walk",
+      "mute": true,
+      "strips": [
+        "Walk"
+      ]
+    },
+    {
+      "name": "Run",
+      "mute": true,
+      "strips": [
+        "Run"
+      ]
+    },
+    {
+      "name": "Jump",
+      "mute": true,
+      "strips": [
+        "Jump"
+      ]
+    },
+    {
+      "name": "Wave",
+      "mute": true,
+      "strips": [
+        "Wave"
+      ]
+    }
+  ],
+  "cap_limit_degrees": 8
+}

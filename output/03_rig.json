@@ -1,0 +1,1201 @@
+{
+  "armature": "ARM_ChibiMushroom",
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "deform": false,
+      "head": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.25
+      ]
+    },
+    {
+      "name": "CTRL_hips",
+      "parent": "root",
+      "deform": false,
+      "head": [
+        0.0,
+        0.0,
+        0.34438
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.44438
+      ]
+    },
+    {
+      "name": "hips",
+      "parent": "CTRL_hips",
+      "deform": true,
+      "head": [
+        0.0,
+        0.0,
+        0.34438
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.44438
+      ]
+    },
+    {
+      "name": "CTRL_spine",
+      "parent": "hips",
+      "deform": false,
+      "head": [
+        0.0,
+        0.0,
+        0.44438
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.56438
+      ]
+    },
+    {
+      "name": "spine_01",
+      "parent": "CTRL_spine",
+      "deform": true,
+      "head": [
+        0.0,
+        0.0,
+        0.44438
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.56438
+      ]
+    },
+    {
+      "name": "CTRL_spine_02",
+      "parent": "spine_01",
+      "deform": false,
+      "head": [
+        0.0,
+        0.0,
+        0.56438
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.68438
+      ]
+    },
+    {
+      "name": "spine_02",
+      "parent": "CTRL_spine_02",
+      "deform": true,
+      "head": [
+        0.0,
+        0.0,
+        0.56438
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.68438
+      ]
+    },
+    {
+      "name": "CTRL_chest",
+      "parent": "spine_02",
+      "deform": false,
+      "head": [
+        0.0,
+        0.0,
+        0.68438
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.80438
+      ]
+    },
+    {
+      "name": "chest",
+      "parent": "CTRL_chest",
+      "deform": true,
+      "head": [
+        0.0,
+        0.0,
+        0.68438
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.80438
+      ]
+    },
+    {
+      "name": "neck",
+      "parent": "chest",
+      "deform": true,
+      "head": [
+        0.0,
+        0.0,
+        0.80438
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.90438
+      ]
+    },
+    {
+      "name": "CTRL_head",
+      "parent": "neck",
+      "deform": false,
+      "head": [
+        0.0,
+        0.0,
+        0.90438
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        1.449
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "CTRL_head",
+      "deform": true,
+      "head": [
+        0.0,
+        0.0,
+        0.90438
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        1.449
+      ]
+    },
+    {
+      "name": "CTRL_cap",
+      "parent": "head",
+      "deform": false,
+      "head": [
+        0.0,
+        0.0,
+        1.479
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        1.749
+      ]
+    },
+    {
+      "name": "cap",
+      "parent": "CTRL_cap",
+      "deform": true,
+      "head": [
+        0.0,
+        0.0,
+        1.479
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        1.749
+      ]
+    },
+    {
+      "name": "cap_jiggle",
+      "parent": "cap",
+      "deform": true,
+      "head": [
+        0.0,
+        0.0,
+        1.749
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        1.919
+      ]
+    },
+    {
+      "name": "curl",
+      "parent": "cap_jiggle",
+      "deform": true,
+      "head": [
+        0.0,
+        0.05,
+        1.849
+      ],
+      "tail": [
+        0.0,
+        0.45,
+        2.049
+      ]
+    },
+    {
+      "name": "CTRL_eye.L",
+      "parent": "head",
+      "deform": false,
+      "head": [
+        -0.22,
+        -0.455,
+        1.02
+      ],
+      "tail": [
+        -0.22,
+        -0.545,
+        1.02
+      ]
+    },
+    {
+      "name": "eye.L",
+      "parent": "CTRL_eye.L",
+      "deform": true,
+      "head": [
+        -0.22,
+        -0.455,
+        1.02
+      ],
+      "tail": [
+        -0.22,
+        -0.545,
+        1.02
+      ]
+    },
+    {
+      "name": "CTRL_eye.R",
+      "parent": "head",
+      "deform": false,
+      "head": [
+        0.22,
+        -0.455,
+        1.02
+      ],
+      "tail": [
+        0.22,
+        -0.545,
+        1.02
+      ]
+    },
+    {
+      "name": "eye.R",
+      "parent": "CTRL_eye.R",
+      "deform": true,
+      "head": [
+        0.22,
+        -0.455,
+        1.02
+      ],
+      "tail": [
+        0.22,
+        -0.545,
+        1.02
+      ]
+    },
+    {
+      "name": "CTRL_mouth",
+      "parent": "head",
+      "deform": false,
+      "head": [
+        -0.0,
+        -0.42128,
+        0.88706
+      ],
+      "tail": [
+        -0.0,
+        -0.50098,
+        0.84779
+      ]
+    },
+    {
+      "name": "mouth",
+      "parent": "CTRL_mouth",
+      "deform": true,
+      "head": [
+        -0.0,
+        -0.42128,
+        0.88706
+      ],
+      "tail": [
+        -0.0,
+        -0.50098,
+        0.84779
+      ]
+    },
+    {
+      "name": "CTRL_face",
+      "parent": "head",
+      "deform": false,
+      "head": [
+        0.0,
+        -0.28,
+        1.02
+      ],
+      "tail": [
+        0.0,
+        -0.4,
+        1.02
+      ]
+    },
+    {
+      "name": "CTRL_arm.L",
+      "parent": "chest",
+      "deform": false,
+      "head": [
+        -0.13221,
+        0.0,
+        0.67496
+      ],
+      "tail": [
+        -0.24779,
+        0.0,
+        0.48104
+      ]
+    },
+    {
+      "name": "arm.L",
+      "parent": "CTRL_arm.L",
+      "deform": true,
+      "head": [
+        -0.13221,
+        0.0,
+        0.67496
+      ],
+      "tail": [
+        -0.24779,
+        0.0,
+        0.48104
+      ]
+    },
+    {
+      "name": "CTRL_arm.R",
+      "parent": "chest",
+      "deform": false,
+      "head": [
+        0.13221,
+        0.0,
+        0.67496
+      ],
+      "tail": [
+        0.24779,
+        0.0,
+        0.48104
+      ]
+    },
+    {
+      "name": "arm.R",
+      "parent": "CTRL_arm.R",
+      "deform": true,
+      "head": [
+        0.13221,
+        0.0,
+        0.67496
+      ],
+      "tail": [
+        0.24779,
+        0.0,
+        0.48104
+      ]
+    },
+    {
+      "name": "CTRL_cape",
+      "parent": "chest",
+      "deform": false,
+      "head": [
+        0.0,
+        0.30484,
+        0.7057
+      ],
+      "tail": [
+        0.0,
+        0.44484,
+        0.51409
+      ]
+    },
+    {
+      "name": "cape_01",
+      "parent": "CTRL_cape",
+      "deform": true,
+      "head": [
+        0.0,
+        0.30484,
+        0.7057
+      ],
+      "tail": [
+        0.0,
+        0.44484,
+        0.51409
+      ]
+    },
+    {
+      "name": "cape_02",
+      "parent": "cape_01",
+      "deform": true,
+      "head": [
+        0.0,
+        0.44484,
+        0.51409
+      ],
+      "tail": [
+        0.0,
+        0.54484,
+        0.27409
+      ]
+    },
+    {
+      "name": "CTRL_cape_side.L",
+      "parent": "chest",
+      "deform": false,
+      "head": [
+        -0.28,
+        0.1,
+        0.7157
+      ],
+      "tail": [
+        -0.52,
+        0.12,
+        0.38409
+      ]
+    },
+    {
+      "name": "cape_side.L",
+      "parent": "CTRL_cape_side.L",
+      "deform": true,
+      "head": [
+        -0.28,
+        0.1,
+        0.7157
+      ],
+      "tail": [
+        -0.52,
+        0.12,
+        0.38409
+      ]
+    },
+    {
+      "name": "CTRL_cape_side.R",
+      "parent": "chest",
+      "deform": false,
+      "head": [
+        0.28,
+        0.1,
+        0.7157
+      ],
+      "tail": [
+        0.52,
+        0.12,
+        0.38409
+      ]
+    },
+    {
+      "name": "cape_side.R",
+      "parent": "CTRL_cape_side.R",
+      "deform": true,
+      "head": [
+        0.28,
+        0.1,
+        0.7157
+      ],
+      "tail": [
+        0.52,
+        0.12,
+        0.38409
+      ]
+    },
+    {
+      "name": "CTRL_leg.L",
+      "parent": "hips",
+      "deform": false,
+      "head": [
+        -0.14,
+        0.0,
+        0.37209
+      ],
+      "tail": [
+        -0.14,
+        0.0,
+        0.11445
+      ]
+    },
+    {
+      "name": "leg.L",
+      "parent": "CTRL_leg.L",
+      "deform": true,
+      "head": [
+        -0.14,
+        0.0,
+        0.37209
+      ],
+      "tail": [
+        -0.14,
+        0.0,
+        0.11445
+      ]
+    },
+    {
+      "name": "CTRL_leg.R",
+      "parent": "hips",
+      "deform": false,
+      "head": [
+        0.14,
+        0.0,
+        0.37209
+      ],
+      "tail": [
+        0.14,
+        0.0,
+        0.11445
+      ]
+    },
+    {
+      "name": "leg.R",
+      "parent": "CTRL_leg.R",
+      "deform": true,
+      "head": [
+        0.14,
+        0.0,
+        0.37209
+      ],
+      "tail": [
+        0.14,
+        0.0,
+        0.11445
+      ]
+    }
+  ],
+  "controllers": [
+    "root",
+    "CTRL_hips",
+    "CTRL_spine",
+    "CTRL_spine_02",
+    "CTRL_chest",
+    "CTRL_head",
+    "CTRL_cap",
+    "CTRL_eye.L",
+    "CTRL_eye.R",
+    "CTRL_mouth",
+    "CTRL_face",
+    "CTRL_arm.L",
+    "CTRL_arm.R",
+    "CTRL_cape",
+    "CTRL_cape_side.L",
+    "CTRL_cape_side.R",
+    "CTRL_leg.L",
+    "CTRL_leg.R"
+  ],
+  "deform_bones": [
+    "hips",
+    "spine_01",
+    "spine_02",
+    "chest",
+    "neck",
+    "head",
+    "cap",
+    "cap_jiggle",
+    "curl",
+    "eye.L",
+    "eye.R",
+    "mouth",
+    "arm.L",
+    "arm.R",
+    "cape_01",
+    "cape_02",
+    "cape_side.L",
+    "cape_side.R",
+    "leg.L",
+    "leg.R"
+  ],
+  "body_weights": {
+    "missing_filled": 0,
+    "max_influences": 4,
+    "min_total_before": 0.970386,
+    "max_total_before": 1.000001,
+    "groups": [
+      "hips",
+      "spine_01",
+      "spine_02",
+      "chest"
+    ]
+  },
+  "cape_weights": {
+    "missing_filled": 0,
+    "max_influences": 3,
+    "min_total_before": 0.957855,
+    "max_total_before": 1.0,
+    "groups": [
+      "chest",
+      "cape_01",
+      "cape_02"
+    ]
+  },
+  "cape_side_weights": {
+    "missing_filled": 0,
+    "groups": [
+      "chest",
+      "cape_01",
+      "cape_02",
+      "cape_side.L",
+      "cape_side.R"
+    ]
+  },
+  "hem_trim_side_weights": {
+    "missing_filled": 0,
+    "groups": [
+      "cape_02",
+      "cape_side.L",
+      "cape_side.R"
+    ]
+  },
+  "shape_keys": {
+    "Eye_L": [
+      "blink",
+      "happy",
+      "sad",
+      "angry",
+      "surprised"
+    ],
+    "Eye_R": [
+      "blink",
+      "happy",
+      "sad",
+      "angry",
+      "surprised"
+    ],
+    "Eye_Highlight_Arc_L": [
+      "blink",
+      "happy",
+      "sad",
+      "angry",
+      "surprised"
+    ],
+    "Eye_Highlight_Arc_R": [
+      "blink",
+      "happy",
+      "sad",
+      "angry",
+      "surprised"
+    ],
+    "Eye_Highlight_Large_L": [
+      "blink",
+      "happy",
+      "sad",
+      "angry",
+      "surprised"
+    ],
+    "Eye_Highlight_Large_R": [
+      "blink",
+      "happy",
+      "sad",
+      "angry",
+      "surprised"
+    ],
+    "Eye_Highlight_Small_L": [
+      "blink",
+      "happy",
+      "sad",
+      "angry",
+      "surprised"
+    ],
+    "Eye_Highlight_Small_R": [
+      "blink",
+      "happy",
+      "sad",
+      "angry",
+      "surprised"
+    ],
+    "Blush_L": [
+      "happy",
+      "sad",
+      "angry",
+      "surprised"
+    ],
+    "Blush_R": [
+      "happy",
+      "sad",
+      "angry",
+      "surprised"
+    ],
+    "Mouth": [
+      "happy",
+      "sad",
+      "angry",
+      "mouth_open",
+      "mouth_o",
+      "surprised"
+    ]
+  },
+  "cap_collision": [
+    {
+      "angle_x": 0,
+      "angle_z": 0.0,
+      "inside": 2110,
+      "outer_inside": 0,
+      "min_signed": -0.298135
+    },
+    {
+      "angle_x": 2,
+      "angle_z": 0.0,
+      "inside": 2115,
+      "outer_inside": 0,
+      "min_signed": -0.299702
+    },
+    {
+      "angle_x": 4,
+      "angle_z": 0.0,
+      "inside": 2120,
+      "outer_inside": 0,
+      "min_signed": -0.301213
+    },
+    {
+      "angle_x": 6,
+      "angle_z": 0.0,
+      "inside": 2150,
+      "outer_inside": 0,
+      "min_signed": -0.303127
+    },
+    {
+      "angle_x": 8,
+      "angle_z": 0.0,
+      "inside": 2257,
+      "outer_inside": 0,
+      "min_signed": -0.305643
+    },
+    {
+      "angle_x": 10,
+      "angle_z": 0.0,
+      "inside": 2376,
+      "outer_inside": 0,
+      "min_signed": -0.307803
+    },
+    {
+      "angle_x": 0.0,
+      "angle_z": 0,
+      "inside": 2110,
+      "outer_inside": 0,
+      "min_signed": -0.298135
+    },
+    {
+      "angle_x": 0.0,
+      "angle_z": 2,
+      "inside": 2223,
+      "outer_inside": 0,
+      "min_signed": -0.299702
+    },
+    {
+      "angle_x": 0.0,
+      "angle_z": 4,
+      "inside": 2322,
+      "outer_inside": 0,
+      "min_signed": -0.301214
+    },
+    {
+      "angle_x": 0.0,
+      "angle_z": 6,
+      "inside": 2519,
+      "outer_inside": 0,
+      "min_signed": -0.303127
+    },
+    {
+      "angle_x": 0.0,
+      "angle_z": 8,
+      "inside": 2853,
+      "outer_inside": 0,
+      "min_signed": -0.305643
+    },
+    {
+      "angle_x": 0.0,
+      "angle_z": 10,
+      "inside": 3157,
+      "outer_inside": 0,
+      "min_signed": -0.307802
+    }
+  ],
+  "weight_audit": {
+    "Arm_L": {
+      "verts": 1490,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "arm.L"
+      ]
+    },
+    "Arm_R": {
+      "verts": 1490,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "arm.R"
+      ]
+    },
+    "Blush_L": {
+      "verts": 666,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "head"
+      ]
+    },
+    "Blush_R": {
+      "verts": 666,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "head"
+      ]
+    },
+    "Body": {
+      "verts": 24194,
+      "missing": 0,
+      "max_influences": 4,
+      "total_min": 0.999999,
+      "total_max": 1.000001,
+      "groups": [
+        "hips",
+        "spine_01",
+        "spine_02",
+        "chest"
+      ]
+    },
+    "Bow_Button": {
+      "verts": 1490,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "chest"
+      ]
+    },
+    "Bow_Knot_L": {
+      "verts": 1490,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "chest"
+      ]
+    },
+    "Bow_Knot_R": {
+      "verts": 1490,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "chest"
+      ]
+    },
+    "Bow_Lobe_L": {
+      "verts": 1490,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "chest"
+      ]
+    },
+    "Bow_Lobe_R": {
+      "verts": 1490,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "chest"
+      ]
+    },
+    "Bow_Tail_L": {
+      "verts": 1490,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "chest"
+      ]
+    },
+    "Bow_Tail_R": {
+      "verts": 1490,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "chest"
+      ]
+    },
+    "Cape": {
+      "verts": 672,
+      "missing": 0,
+      "max_influences": 4,
+      "total_min": 0.999999,
+      "total_max": 1.0,
+      "groups": [
+        "chest",
+        "cape_01",
+        "cape_02",
+        "cape_side.L",
+        "cape_side.R"
+      ]
+    },
+    "Cape_Hem_Trim": {
+      "verts": 580,
+      "missing": 0,
+      "max_influences": 2,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "cape_02",
+        "cape_side.L",
+        "cape_side.R"
+      ]
+    },
+    "Eye_Highlight_Arc_L": {
+      "verts": 60,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "eye.L"
+      ]
+    },
+    "Eye_Highlight_Arc_R": {
+      "verts": 60,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "eye.R"
+      ]
+    },
+    "Eye_Highlight_Large_L": {
+      "verts": 2498,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "eye.L"
+      ]
+    },
+    "Eye_Highlight_Large_R": {
+      "verts": 2498,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "eye.R"
+      ]
+    },
+    "Eye_Highlight_Small_L": {
+      "verts": 2498,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "eye.L"
+      ]
+    },
+    "Eye_Highlight_Small_R": {
+      "verts": 2498,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "eye.R"
+      ]
+    },
+    "Eye_L": {
+      "verts": 9986,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "eye.L"
+      ]
+    },
+    "Eye_R": {
+      "verts": 9986,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "eye.R"
+      ]
+    },
+    "Hat_Bump": {
+      "verts": 1490,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "cap"
+      ]
+    },
+    "Hat_Bump_Curl": {
+      "verts": 5870,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "cap"
+      ]
+    },
+    "Hat_Cap": {
+      "verts": 8402,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "cap"
+      ]
+    },
+    "Hat_Curl": {
+      "verts": 9326,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "curl"
+      ]
+    },
+    "Hat_Front_Patch": {
+      "verts": 32,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "cap"
+      ]
+    },
+    "Hat_Rim": {
+      "verts": 1920,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "cap"
+      ]
+    },
+    "Hat_Spot_Large": {
+      "verts": 50,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "cap"
+      ]
+    },
+    "Hat_Spot_Medium": {
+      "verts": 50,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "cap"
+      ]
+    },
+    "Hat_Spot_Small": {
+      "verts": 50,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "cap"
+      ]
+    },
+    "Head": {
+      "verts": 24194,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "head"
+      ]
+    },
+    "Leg_L": {
+      "verts": 4996,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "leg.L"
+      ]
+    },
+    "Leg_R": {
+      "verts": 4996,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "leg.R"
+      ]
+    },
+    "Mouth": {
+      "verts": 482,
+      "missing": 0,
+      "max_influences": 1,
+      "total_min": 1.0,
+      "total_max": 1.0,
+      "groups": [
+        "mouth"
+      ]
+    }
+  },
+  "weight_problems": [],
+  "mouth_center": [
+    -0.0,
+    -0.43128,
+    0.88706
+  ],
+  "eye_centers": {
+    "L": [
+      -0.22,
+      -0.425,
+      1.02
+    ],
+    "R": [
+      0.22,
+      -0.425,
+      1.02
+    ]
+  }
+}

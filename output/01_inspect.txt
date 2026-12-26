@@ -1,0 +1,247 @@
+==============================================================================
+CHIBI MUSHROOM - INSPECTION
+==============================================================================
+Blender      : 5.2.2 LTS
+File         : /Users/yonan/Downloads/Chibi mushroom.blend
+Scene        : Scene  fps=24  frames=1..250  engine=BLENDER_EEVEE
+Counts       : 41 objects, 34 meshes, 0 armatures, 0 actions
+
+------------------------------------------------------------------------------
+OBJECTS
+------------------------------------------------------------------------------
+Arm_L                        MESH      parent=-                    loc=[-0.19, 0.0, 0.58] rot=[0.0, -0.24435, 0.0] scale=[0.88947, 0.88947, 0.88947]
+    world bbox min=[-0.28254, -0.083, 0.448] max=[-0.09746, 0.083, 0.712] size=[0.18509, 0.16601, 0.26401]
+    mesh: v=1490 f=1488 mats=['M_Skin'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 1}
+
+Arm_R                        MESH      parent=-                    loc=[0.19, 0.0, 0.58] rot=[0.0, 0.24435, 0.0] scale=[0.88947, 0.88947, 0.88947]
+    world bbox min=[0.09746, -0.083, 0.448] max=[0.28254, 0.083, 0.712] size=[0.18509, 0.16601, 0.26401]
+    mesh: v=1490 f=1488 mats=['M_Skin'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 1}
+
+Blush_L                      MESH      parent=-                    loc=[-0.27, -0.33438, 0.875] rot=[0.0, 0.0, 0.0] scale=[0.88947, 0.88947, 0.88947]
+    world bbox min=[-0.29088, -0.38599, 0.86449] max=[-0.16017, -0.32816, 0.89084] size=[0.13071, 0.05783, 0.02635]
+    mesh: v=666 f=720 mats=['M_Blush'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 2}
+
+Blush_R                      MESH      parent=-                    loc=[0.17, -0.38799, 0.875] rot=[0.0, 0.0, 0.0] scale=[0.88947, 0.88947, 0.88947]
+    world bbox min=[0.14912, -0.39422, 0.86449] max=[0.27983, -0.33638, 0.89084] size=[0.13071, 0.05783, 0.02635]
+    mesh: v=666 f=720 mats=['M_Blush'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 2}
+
+Body                         MESH      parent=-                    loc=[0.0, 0.0, 0.6] rot=[0.0, 0.0, 0.0] scale=[0.88947, 0.88947, 0.88947]
+    world bbox min=[-0.19831, -0.17896, 0.32438] max=[0.19831, 0.17896, 0.87562] size=[0.39662, 0.35793, 0.55124]
+    mesh: v=24194 f=24192 mats=['M_Skin'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 1}
+
+Bow_Button                   MESH      parent=Body                 loc=[0.0, -0.325, 0.68] rot=[0.0, 0.0, 0.0] scale=[0.052, 0.052, 0.052]
+    world bbox min=[-0.04543, -0.33451, 0.62505] max=[0.04543, -0.24364, 0.71727] size=[0.09087, 0.09087, 0.09222]
+    mesh: v=1490 f=1488 mats=['M_Cream'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 5}
+
+Bow_Knot_L                   MESH      parent=Body                 loc=[-0.09, 0.36, 0.73] rot=[0.0, 0.0, 0.0] scale=[0.075, 0.045, 0.075]
+    world bbox min=[-0.14558, 0.28089, 0.64913] max=[-0.01452, 0.35953, 0.78214] size=[0.13106, 0.07864, 0.13301]
+    mesh: v=1490 f=1488 mats=['M_Red'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 5}
+
+Bow_Knot_R                   MESH      parent=Body                 loc=[0.09, 0.36, 0.73] rot=[0.0, 0.0, 0.0] scale=[0.075, 0.045, 0.075]
+    world bbox min=[0.01452, 0.28089, 0.64913] max=[0.14558, 0.35953, 0.78214] size=[0.13106, 0.07864, 0.13301]
+    mesh: v=1490 f=1488 mats=['M_Red'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 5}
+
+Bow_Lobe_L                   MESH      parent=Body                 loc=[-0.14, -0.3, 0.67] rot=[0.0, 0.0, 0.20944] scale=[0.13, 0.035, 0.085]
+    world bbox min=[-0.24199, -0.32037, 0.58689] max=[-0.00706, -0.21331, 0.73763] size=[0.23492, 0.10706, 0.15074]
+    mesh: v=1490 f=1488 mats=['M_Red'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 5}
+
+Bow_Lobe_R                   MESH      parent=Body                 loc=[0.14, -0.3, 0.67] rot=[0.0, 0.0, -0.20944] scale=[0.13, 0.035, 0.085]
+    world bbox min=[0.00706, -0.32037, 0.58689] max=[0.24199, -0.21331, 0.73763] size=[0.23492, 0.10706, 0.15074]
+    mesh: v=1490 f=1488 mats=['M_Red'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 5}
+
+Bow_Tail_L                   MESH      parent=Body                 loc=[-0.075, -0.29, 0.6] rot=[0.0, -0.27925, 0.0] scale=[0.045, 0.025, 0.1]
+    world bbox min=[-0.12895, -0.27979, 0.50393] max=[-0.00447, -0.2361, 0.69607] size=[0.12447, 0.04369, 0.19215]
+    mesh: v=1490 f=1488 mats=['M_Red'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 5}
+
+Bow_Tail_R                   MESH      parent=Body                 loc=[0.075, -0.29, 0.6] rot=[0.0, 0.27925, 0.0] scale=[0.045, -0.005, 0.1]
+    world bbox min=[0.00447, -0.26232, 0.50393] max=[0.12895, -0.25358, 0.69607] size=[0.12447, 0.00874, 0.19215]
+    mesh: v=1490 f=1488 mats=['M_Red'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 5}
+
+Cam_34                       CAMERA    parent=-                    loc=[6.15189, -8.60699, 3.91944] rot=[1.31441, 0.0, 0.61073] scale=[1.0, 1.0, 1.0]
+    world bbox min=[6.15189, -8.60699, 3.91944] max=[6.15189, -8.60699, 3.91944] size=[0.0, 0.0, 0.0]
+
+Cam_Back                     CAMERA    parent=-                    loc=[0.05, 11.11, 1.13] rot=[1.5708, -0.0, 3.14159] scale=[1.0, 1.0, 1.0]
+    world bbox min=[0.05, 11.11, 1.13] max=[0.05, 11.11, 1.13] size=[0.0, 0.0, 0.0]
+
+Cam_Front                    CAMERA    parent=-                    loc=[0.05, -10.89, 1.13] rot=[1.5708, -0.0, 0.0] scale=[1.0, 1.0, 1.0]
+    world bbox min=[0.05, -10.89, 1.13] max=[0.05, -10.89, 1.13] size=[0.0, 0.0, 0.0]
+
+Cam_Side                     CAMERA    parent=-                    loc=[11.05, 0.11, 1.13] rot=[1.5708, -0.0, 1.5708] scale=[1.0, 1.0, 1.0]
+    world bbox min=[11.05, 0.11, 1.13] max=[11.05, 0.11, 1.13] size=[0.0, 0.0, 0.0]
+
+Cape                         MESH      parent=Body                 loc=[0.0, 0.0, -0.2] rot=[0.0, 0.0, 0.0] scale=[1.0, 1.0, 1.0]
+    world bbox min=[-0.54869, -0.43365, 0.21409] max=[0.54836, 0.52484, 0.7557] size=[1.09705, 0.95849, 0.54162]
+    mesh: v=672 f=670 mats=['M_Red', 'M_RedDark'] vgroups=[]
+    custom props: {'build_stage': 5}
+
+Cape_Hem_Trim                MESH      parent=Body                 loc=[0.0, 0.0, -0.2] rot=[0.0, 0.0, 0.0] scale=[1.0, 1.0, 1.0]
+    world bbox min=[-0.56441, -0.44743, 0.19266] max=[0.56416, 0.54042, 0.33412] size=[1.12858, 0.98784, 0.14146]
+    mesh: v=580 f=566 mats=['M_Cream'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 5}
+
+Eye_Highlight_Arc_L          MESH      parent=-                    loc=[-0.02197, 0.03445, 0.06356] rot=[0.0, 0.0, 0.0] scale=[0.88947, 0.88947, 0.88947]
+    world bbox min=[-0.2807, -0.42786, 0.89967] max=[-0.15461, -0.41439, 0.95245] size=[0.12609, 0.01346, 0.05279]
+    mesh: v=60 f=58 mats=['M_White'] vgroups=[]
+    custom props: {'build_stage': 2}
+
+Eye_Highlight_Arc_R          MESH      parent=-                    loc=[0.02031, 0.02289, 0.06841] rot=[0.0, 0.0, 0.0] scale=[0.88947, 0.88947, 0.88947]
+    world bbox min=[0.15295, -0.43942, 0.90452] max=[0.27904, -0.42595, 0.9573] size=[0.12609, 0.01346, 0.05279]
+    mesh: v=60 f=58 mats=['M_White'] vgroups=[]
+    custom props: {'build_stage': 2}
+
+Eye_Highlight_Large_L        MESH      parent=-                    loc=[-0.25, -0.45012, 1.065] rot=[0.0, 0.0, 0.0] scale=[0.02668, 0.00712, 0.03736]
+    world bbox min=[-0.2764, -0.45716, 1.0277] max=[-0.2236, -0.44308, 1.1023] size=[0.05281, 0.01408, 0.0746]
+    mesh: v=2498 f=2496 mats=['M_White'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 2}
+
+Eye_Highlight_Large_R        MESH      parent=-                    loc=[0.19, -0.45012, 1.065] rot=[0.0, 0.0, 0.0] scale=[0.02668, 0.00712, 0.03736]
+    world bbox min=[0.1636, -0.45716, 1.0277] max=[0.2164, -0.44308, 1.1023] size=[0.05281, 0.01408, 0.0746]
+    mesh: v=2498 f=2496 mats=['M_White'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 2}
+
+Eye_Highlight_Small_L        MESH      parent=-                    loc=[-0.185, -0.45893, 0.975] rot=[0.0, 0.0, 0.0] scale=[0.01423, 0.00534, 0.01779]
+    world bbox min=[-0.19908, -0.46421, 0.95724] max=[-0.17092, -0.45365, 0.99276] size=[0.02816, 0.01056, 0.03552]
+    mesh: v=2498 f=2496 mats=['M_White'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 2}
+
+Eye_Highlight_Small_R        MESH      parent=-                    loc=[0.255, -0.45893, 0.975] rot=[0.0, 0.0, 0.0] scale=[0.01423, 0.00534, 0.01779]
+    world bbox min=[0.24092, -0.46421, 0.95724] max=[0.26908, -0.45365, 0.99276] size=[0.02816, 0.01056, 0.03552]
+    mesh: v=2498 f=2496 mats=['M_White'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 2}
+
+Eye_L                        MESH      parent=-                    loc=[-0.22, -0.425, 1.02] rot=[0.0, 0.0, 0.0] scale=[0.07561, 0.04003, 0.11563]
+    world bbox min=[-0.29481, -0.46461, 0.90455] max=[-0.14519, -0.38539, 1.13545] size=[0.14963, 0.07921, 0.2309]
+    mesh: v=9986 f=9984 mats=['M_EyeBrown'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 2}
+
+Eye_R                        MESH      parent=-                    loc=[0.22, -0.425, 1.02] rot=[0.0, 0.0, 0.0] scale=[0.07561, 0.04003, 0.11563]
+    world bbox min=[0.14519, -0.46461, 0.90455] max=[0.29481, -0.38539, 1.13545] size=[0.14963, 0.07921, 0.2309]
+    mesh: v=9986 f=9984 mats=['M_EyeBrown'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 2}
+
+Fill_Light                   LIGHT     parent=-                    loc=[4.0, -2.0, 2.5] rot=[1.27391, 0.0, 1.08018] scale=[1.0, 1.0, 1.0]
+    world bbox min=[4.0, -2.0, 2.5] max=[4.0, -2.0, 2.5] size=[0.0, 0.0, 0.0]
+
+Hat_Bump                     MESH      parent=Head                 loc=[-0.5, -0.02, 1.42] rot=[0.0, 0.0, 0.0] scale=[1.0, 1.0, 1.0]
+    world bbox min=[-0.52337, -0.09643, 1.30814] max=[-0.3661, 0.06085, 1.46775] size=[0.15727, 0.15727, 0.15961]
+    mesh: v=1490 f=1488 mats=['M_Red'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 4}
+
+Hat_Bump_Curl                MESH      parent=Head                 loc=[0.0, 0.0, 0.0] rot=[0.0, 0.0, 0.0] scale=[1.0, 1.0, 1.0]
+    world bbox min=[-0.65772, -0.05603, 1.32354] max=[-0.41954, 0.02045, 1.48842] size=[0.23819, 0.07648, 0.16488]
+    mesh: v=5870 f=5820 mats=['M_Red'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 4}
+
+Hat_Cap                      MESH      parent=Head                 loc=[0.0, 0.0, 0.0] rot=[0.0, 0.0, 0.0] scale=[1.0, 1.0, 1.0]
+    world bbox min=[-0.75067, -0.75387, 1.16793] max=[0.79555, 0.78891, 1.85652] size=[1.54622, 1.54278, 0.68859]
+    mesh: v=8402 f=8400 mats=['M_Red'] vgroups=[]
+    custom props: {'build_stage': 3}
+
+Hat_Curl                     MESH      parent=Head                 loc=[0.0, 0.0, 0.0] rot=[0.0, 0.0, 0.0] scale=[1.0, 1.0, 1.0]
+    world bbox min=[-0.10261, -0.08851, 1.74504] max=[0.10261, 0.55389, 2.1255] size=[0.20521, 0.64239, 0.38046]
+    mesh: v=9326 f=9276 mats=['M_Red'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 4}
+
+Hat_Front_Patch              MESH      parent=Head                 loc=[0.0, -0.70563, 1.26904] rot=[0.4869, -0.0, 0.0] scale=[1.0, 1.0, 1.0]
+    world bbox min=[-0.15172, -0.75353, 1.18184] max=[0.15116, -0.52842, 1.31886] size=[0.30289, 0.22511, 0.13702]
+    mesh: v=32 f=45 mats=['M_Cream'] vgroups=[]
+    custom props: {'build_stage': 4}
+
+Hat_Rim                      MESH      parent=Head                 loc=[0.0, 0.0, 0.0] rot=[0.0, 0.0, 0.0] scale=[1.0, 1.0, 1.0]
+    world bbox min=[-0.80316, -0.80648, 1.13358] max=[0.84958, 0.84274, 1.29987] size=[1.65274, 1.64922, 0.16628]
+    mesh: v=1920 f=1920 mats=['M_Cream'] vgroups=[]
+    custom props: {'build_stage': 3}
+
+Hat_Spot_Large               MESH      parent=Head                 loc=[0.0, -0.44279, 1.50265] rot=[0.81396, 0.0, 0.0] scale=[1.0, 1.0, 1.0]
+    world bbox min=[-0.11489, -0.50113, 1.34936] max=[0.11503, -0.28794, 1.57304] size=[0.22991, 0.21319, 0.22368]
+    mesh: v=50 f=72 mats=['M_Cream'] vgroups=[]
+    custom props: {'build_stage': 4}
+
+Hat_Spot_Medium              MESH      parent=Head                 loc=[0.23302, -0.23302, 1.65866] rot=[0.93429, 0.0, 0.7854] scale=[1.0, 1.0, 1.0]
+    world bbox min=[0.10223, -0.30789, 1.5129] max=[0.30777, -0.10235, 1.68291] size=[0.20554, 0.20554, 0.17001]
+    mesh: v=50 f=72 mats=['M_Cream'] vgroups=[]
+    custom props: {'build_stage': 4}
+
+Hat_Spot_Small               MESH      parent=Head                 loc=[-0.42054, -0.42054, 1.39012] rot=[0.66829, 0.0, -0.7854] scale=[1.0, 1.0, 1.0]
+    world bbox min=[-0.4532, -0.45334, 1.30407] max=[-0.28961, -0.28974, 1.4096] size=[0.1636, 0.1636, 0.10553]
+    mesh: v=50 f=72 mats=['M_Cream'] vgroups=[]
+    custom props: {'build_stage': 4}
+
+Head                         MESH      parent=-                    loc=[0.0, 0.0, 1.13] rot=[0.0, 0.0, 0.0] scale=[0.88947, 0.88947, 0.88947]
+    world bbox min=[-0.48703, -0.48703, 0.641] max=[0.48703, 0.48703, 1.619] size=[0.97406, 0.97406, 0.978]
+    mesh: v=24194 f=24192 mats=['M_Skin'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 1}
+
+Key_Light                    LIGHT     parent=-                    loc=[-3.5, -4.5, 4.5] rot=[1.04582, -0.0, -0.65622] scale=[1.0, 1.0, 1.0]
+    world bbox min=[-3.5, -4.5, 4.5] max=[-3.5, -4.5, 4.5] size=[0.0, 0.0, 0.0]
+
+Leg_L                        MESH      parent=-                    loc=[-0.14, 0.0, 0.25] rot=[0.0, 0.0, 0.0] scale=[0.88947, 0.88947, 0.88947]
+    world bbox min=[-0.25442, -0.18965, 0.09445] max=[-0.02558, 0.1096, 0.39209] size=[0.22884, 0.29925, 0.29764]
+    mesh: v=4996 f=4992 mats=['M_Skin'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 1}
+
+Leg_R                        MESH      parent=-                    loc=[0.14, 0.0, 0.25] rot=[0.0, 0.0, 0.0] scale=[0.88947, 0.88947, 0.88947]
+    world bbox min=[0.02558, -0.18965, 0.09445] max=[0.25442, 0.1096, 0.39209] size=[0.22884, 0.29925, 0.29764]
+    mesh: v=4996 f=4992 mats=['M_Skin'] vgroups=[]
+    uv layers: ['UVMap']
+    custom props: {'build_stage': 1}
+
+Rim_Light                    LIGHT     parent=-                    loc=[0.0, 4.0, 3.8] rot=[0.96931, -0.0, -3.12874] scale=[1.0, 1.0, 1.0]
+    world bbox min=[0.0, 4.0, 3.8] max=[0.0, 4.0, 3.8] size=[0.0, 0.0, 0.0]
+
+------------------------------------------------------------------------------
+ARMATURES / ANIMATION
+------------------------------------------------------------------------------
+No armature found.
+No actions found.
+
+------------------------------------------------------------------------------
+TRANSFORM STATUS (local, ignoring parent)
+------------------------------------------------------------------------------
+Meshes with non-identity local transform: ['Arm_L', 'Arm_R', 'Blush_L', 'Blush_R', 'Body', 'Bow_Button', 'Bow_Knot_L', 'Bow_Knot_R', 'Bow_Lobe_L', 'Bow_Lobe_R', 'Bow_Tail_L', 'Bow_Tail_R', 'Cape', 'Cape_Hem_Trim', 'Eye_Highlight_Arc_L', 'Eye_Highlight_Arc_R', 'Eye_Highlight_Large_L', 'Eye_Highlight_Large_R', 'Eye_Highlight_Small_L', 'Eye_Highlight_Small_R', 'Eye_L', 'Eye_R', 'Hat_Bump', 'Hat_Front_Patch', 'Hat_Spot_Large', 'Hat_Spot_Medium', 'Hat_Spot_Small', 'Head', 'Leg_L', 'Leg_R']
+
+------------------------------------------------------------------------------
+PART GROUPING (by collection / name prefix)
+------------------------------------------------------------------------------
+Body: ['Arm_L', 'Arm_R', 'Blush_L', 'Blush_R', 'Body', 'Eye_Highlight_Arc_L', 'Eye_Highlight_Arc_R', 'Eye_Highlight_Large_L', 'Eye_Highlight_Large_R', 'Eye_Highlight_Small_L', 'Eye_Highlight_Small_R', 'Eye_L', 'Eye_R', 'Head', 'Leg_L', 'Leg_R']
+Cape: ['Bow_Button', 'Bow_Knot_L', 'Bow_Knot_R', 'Bow_Lobe_L', 'Bow_Lobe_R', 'Bow_Tail_L', 'Bow_Tail_R', 'Cape', 'Cape_Hem_Trim']
+Hat: ['Hat_Bump', 'Hat_Bump_Curl', 'Hat_Cap', 'Hat_Curl', 'Hat_Front_Patch', 'Hat_Rim', 'Hat_Spot_Large', 'Hat_Spot_Medium', 'Hat_Spot_Small']
+
+JSON written: /Users/yonan/Downloads/chibi_mushroom_rig/output/01_inspect.json
+Preview written: /Users/yonan/Downloads/chibi_mushroom_rig/output/01_preview.png

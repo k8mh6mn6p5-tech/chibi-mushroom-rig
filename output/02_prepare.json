@@ -1,0 +1,1774 @@
+{
+  "meshes": [
+    {
+      "name": "Arm_L",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.28254,
+        -0.083,
+        0.448
+      ],
+      "bbox_before_max": [
+        -0.09746,
+        0.083,
+        0.712
+      ],
+      "bbox_after_min": [
+        -0.25979,
+        -0.083,
+        0.46304
+      ],
+      "bbox_after_max": [
+        -0.12021,
+        0.083,
+        0.69696
+      ],
+      "bbox_delta_max": 0.022754,
+      "max_vertex_displacement": 6.1e-08,
+      "geometry_checksum_before": "b7620e7debc4912b4aacfd30bf8f9214d42f5826249ad696802287e40042096e",
+      "geometry_checksum_after": "772693226eb50b44556fdc2289a697650b42c800a37a436a49fe7957a594dd5f",
+      "geometry_unchanged": true,
+      "verts_before": 1490,
+      "verts_after": 1490,
+      "polys_before": 1488,
+      "polys_after": 1488,
+      "smooth_faces_before": 1488,
+      "smooth_faces_after": 1488,
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "Arm_R",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        0.09746,
+        -0.083,
+        0.448
+      ],
+      "bbox_before_max": [
+        0.28254,
+        0.083,
+        0.712
+      ],
+      "bbox_after_min": [
+        0.12021,
+        -0.083,
+        0.46304
+      ],
+      "bbox_after_max": [
+        0.25979,
+        0.083,
+        0.69696
+      ],
+      "bbox_delta_max": 0.022754,
+      "max_vertex_displacement": 6.1e-08,
+      "geometry_checksum_before": "54ac146336dfc48773da9b569a3fd2abf39ba6dc77d8493167b74509db22a48a",
+      "geometry_checksum_after": "89cb5983aa5480453486418098ea4ac62dd0a67b3442a2da2a8dd2bd165fba36",
+      "geometry_unchanged": true,
+      "verts_before": 1490,
+      "verts_after": 1490,
+      "polys_before": 1488,
+      "polys_after": 1488,
+      "smooth_faces_before": 1488,
+      "smooth_faces_after": 1488,
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "Blush_L",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.29088,
+        -0.38599,
+        0.86449
+      ],
+      "bbox_before_max": [
+        -0.16017,
+        -0.32816,
+        0.89084
+      ],
+      "bbox_after_min": [
+        -0.29088,
+        -0.38599,
+        0.86449
+      ],
+      "bbox_after_max": [
+        -0.16017,
+        -0.32816,
+        0.89084
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "b24136d3efc995bf7f4869f4d7e261d3395731345e56a5d7f78da7ed557a86bb",
+      "geometry_checksum_after": "b24136d3efc995bf7f4869f4d7e261d3395731345e56a5d7f78da7ed557a86bb",
+      "geometry_unchanged": true,
+      "verts_before": 666,
+      "verts_after": 666,
+      "polys_before": 720,
+      "polys_after": 720,
+      "smooth_faces_before": 720,
+      "smooth_faces_after": 720,
+      "materials": [
+        "M_Blush"
+      ]
+    },
+    {
+      "name": "Blush_R",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        0.14912,
+        -0.39422,
+        0.86449
+      ],
+      "bbox_before_max": [
+        0.27983,
+        -0.33638,
+        0.89084
+      ],
+      "bbox_after_min": [
+        0.14912,
+        -0.39422,
+        0.86449
+      ],
+      "bbox_after_max": [
+        0.27983,
+        -0.33638,
+        0.89084
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "efcfaf1d8dc65b72c693c986cf50888ab7f9dfa5db5b4ab28f3901ec06450ccb",
+      "geometry_checksum_after": "efcfaf1d8dc65b72c693c986cf50888ab7f9dfa5db5b4ab28f3901ec06450ccb",
+      "geometry_unchanged": true,
+      "verts_before": 666,
+      "verts_after": 666,
+      "polys_before": 720,
+      "polys_after": 720,
+      "smooth_faces_before": 720,
+      "smooth_faces_after": 720,
+      "materials": [
+        "M_Blush"
+      ]
+    },
+    {
+      "name": "Body",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.19831,
+        -0.17896,
+        0.32438
+      ],
+      "bbox_before_max": [
+        0.19831,
+        0.17896,
+        0.87562
+      ],
+      "bbox_after_min": [
+        -0.19831,
+        -0.17896,
+        0.32438
+      ],
+      "bbox_after_max": [
+        0.19831,
+        0.17896,
+        0.87562
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "8f0a40d264fc0fcf515acb26c991487283b44411c8b35556aeb78594bb843833",
+      "geometry_checksum_after": "8f0a40d264fc0fcf515acb26c991487283b44411c8b35556aeb78594bb843833",
+      "geometry_unchanged": true,
+      "verts_before": 24194,
+      "verts_after": 24194,
+      "polys_before": 24192,
+      "polys_after": 24192,
+      "smooth_faces_before": 24192,
+      "smooth_faces_after": 24192,
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "Bow_Button",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.04543,
+        -0.33451,
+        0.62505
+      ],
+      "bbox_before_max": [
+        0.04543,
+        -0.24364,
+        0.71727
+      ],
+      "bbox_after_min": [
+        -0.04543,
+        -0.33451,
+        0.62505
+      ],
+      "bbox_after_max": [
+        0.04543,
+        -0.24364,
+        0.71727
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "0bfec9a9d6798c67b42f1abe62b276d25f7c72e73ef3b3c91978d8ab736f9ca6",
+      "geometry_checksum_after": "0bfec9a9d6798c67b42f1abe62b276d25f7c72e73ef3b3c91978d8ab736f9ca6",
+      "geometry_unchanged": true,
+      "verts_before": 1490,
+      "verts_after": 1490,
+      "polys_before": 1488,
+      "polys_after": 1488,
+      "smooth_faces_before": 1488,
+      "smooth_faces_after": 1488,
+      "materials": [
+        "M_Cream"
+      ]
+    },
+    {
+      "name": "Bow_Knot_L",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.14558,
+        0.28089,
+        0.64913
+      ],
+      "bbox_before_max": [
+        -0.01452,
+        0.35953,
+        0.78214
+      ],
+      "bbox_after_min": [
+        -0.14558,
+        0.28089,
+        0.64913
+      ],
+      "bbox_after_max": [
+        -0.01452,
+        0.35953,
+        0.78214
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "b668cd0aaeb76954884f4ac95704755664ab429d60e53c28553890655ee73d22",
+      "geometry_checksum_after": "b668cd0aaeb76954884f4ac95704755664ab429d60e53c28553890655ee73d22",
+      "geometry_unchanged": true,
+      "verts_before": 1490,
+      "verts_after": 1490,
+      "polys_before": 1488,
+      "polys_after": 1488,
+      "smooth_faces_before": 1488,
+      "smooth_faces_after": 1488,
+      "materials": [
+        "M_Red"
+      ]
+    },
+    {
+      "name": "Bow_Knot_R",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        0.01452,
+        0.28089,
+        0.64913
+      ],
+      "bbox_before_max": [
+        0.14558,
+        0.35953,
+        0.78214
+      ],
+      "bbox_after_min": [
+        0.01452,
+        0.28089,
+        0.64913
+      ],
+      "bbox_after_max": [
+        0.14558,
+        0.35953,
+        0.78214
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "d235afe023cca33a0398da2754b5d2c5215fe623c2ebf62b3d055e70c4503c24",
+      "geometry_checksum_after": "d235afe023cca33a0398da2754b5d2c5215fe623c2ebf62b3d055e70c4503c24",
+      "geometry_unchanged": true,
+      "verts_before": 1490,
+      "verts_after": 1490,
+      "polys_before": 1488,
+      "polys_after": 1488,
+      "smooth_faces_before": 1488,
+      "smooth_faces_after": 1488,
+      "materials": [
+        "M_Red"
+      ]
+    },
+    {
+      "name": "Bow_Lobe_L",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.24199,
+        -0.32037,
+        0.58689
+      ],
+      "bbox_before_max": [
+        -0.00706,
+        -0.21331,
+        0.73763
+      ],
+      "bbox_after_min": [
+        -0.23563,
+        -0.30495,
+        0.58689
+      ],
+      "bbox_after_max": [
+        -0.01342,
+        -0.22873,
+        0.73763
+      ],
+      "bbox_delta_max": 0.015421,
+      "max_vertex_displacement": 3.3e-08,
+      "geometry_checksum_before": "15753b05aa2b387151d1355de20fd46214b67bdb0488090a962592d175c93fe6",
+      "geometry_checksum_after": "7c39e58e3cb61792c05bc5c5ae3d93488da500a9ce4523e92141fb413f9aa837",
+      "geometry_unchanged": true,
+      "verts_before": 1490,
+      "verts_after": 1490,
+      "polys_before": 1488,
+      "polys_after": 1488,
+      "smooth_faces_before": 1488,
+      "smooth_faces_after": 1488,
+      "materials": [
+        "M_Red"
+      ]
+    },
+    {
+      "name": "Bow_Lobe_R",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        0.00706,
+        -0.32037,
+        0.58689
+      ],
+      "bbox_before_max": [
+        0.24199,
+        -0.21331,
+        0.73763
+      ],
+      "bbox_after_min": [
+        0.01342,
+        -0.30495,
+        0.58689
+      ],
+      "bbox_after_max": [
+        0.23563,
+        -0.22873,
+        0.73763
+      ],
+      "bbox_delta_max": 0.015421,
+      "max_vertex_displacement": 3.3e-08,
+      "geometry_checksum_before": "cd433f03213ba728f09dba53314a08ac98dac1d327dc4d94fb2d3bf5e8b0abef",
+      "geometry_checksum_after": "e48c51fad3b2ef565775fb241b02f3c26e776123688554bb955d4a4437f71b05",
+      "geometry_unchanged": true,
+      "verts_before": 1490,
+      "verts_after": 1490,
+      "polys_before": 1488,
+      "polys_after": 1488,
+      "smooth_faces_before": 1488,
+      "smooth_faces_after": 1488,
+      "materials": [
+        "M_Red"
+      ]
+    },
+    {
+      "name": "Bow_Tail_L",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.12895,
+        -0.27979,
+        0.50393
+      ],
+      "bbox_before_max": [
+        -0.00447,
+        -0.2361,
+        0.69607
+      ],
+      "bbox_after_min": [
+        -0.11167,
+        -0.27979,
+        0.51428
+      ],
+      "bbox_after_max": [
+        -0.02175,
+        -0.2361,
+        0.68572
+      ],
+      "bbox_delta_max": 0.017277,
+      "max_vertex_displacement": 6e-08,
+      "geometry_checksum_before": "54a1b8b763fe1c6ce49c964179fb01d5062086e7888b959f9395c1e18e3cee90",
+      "geometry_checksum_after": "06d00f5a9d12c3bd5249d1d50247b9df22dfad52a2764232d18fba1f6f0929b0",
+      "geometry_unchanged": true,
+      "verts_before": 1490,
+      "verts_after": 1490,
+      "polys_before": 1488,
+      "polys_after": 1488,
+      "smooth_faces_before": 1488,
+      "smooth_faces_after": 1488,
+      "materials": [
+        "M_Red"
+      ]
+    },
+    {
+      "name": "Bow_Tail_R",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        0.00447,
+        -0.26232,
+        0.50393
+      ],
+      "bbox_before_max": [
+        0.12895,
+        -0.25358,
+        0.69607
+      ],
+      "bbox_after_min": [
+        0.02175,
+        -0.26232,
+        0.51428
+      ],
+      "bbox_after_max": [
+        0.11167,
+        -0.25358,
+        0.68572
+      ],
+      "bbox_delta_max": 0.017277,
+      "max_vertex_displacement": 6e-08,
+      "geometry_checksum_before": "5e6f9e0377f5f4a629e64fd5540bfa05a474d588f0e8c23dd4880f1142d41ac2",
+      "geometry_checksum_after": "110a8972949498b0b6cbde942b6e80770abcc6244b9303ef774df6416081e8c6",
+      "geometry_unchanged": true,
+      "verts_before": 1490,
+      "verts_after": 1490,
+      "polys_before": 1488,
+      "polys_after": 1488,
+      "smooth_faces_before": 1488,
+      "smooth_faces_after": 1488,
+      "materials": [
+        "M_Red"
+      ]
+    },
+    {
+      "name": "Cape",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.54869,
+        -0.43365,
+        0.21409
+      ],
+      "bbox_before_max": [
+        0.54836,
+        0.52484,
+        0.7557
+      ],
+      "bbox_after_min": [
+        -0.54869,
+        -0.43365,
+        0.21409
+      ],
+      "bbox_after_max": [
+        0.54836,
+        0.52484,
+        0.7557
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "e0fc499d7e86dca1c6aedd8cf3ec67faca3af6d76692437be6468245c782b639",
+      "geometry_checksum_after": "e0fc499d7e86dca1c6aedd8cf3ec67faca3af6d76692437be6468245c782b639",
+      "geometry_unchanged": true,
+      "verts_before": 672,
+      "verts_after": 672,
+      "polys_before": 670,
+      "polys_after": 670,
+      "smooth_faces_before": 670,
+      "smooth_faces_after": 670,
+      "materials": [
+        "M_Red",
+        "M_RedDark"
+      ]
+    },
+    {
+      "name": "Cape_Hem_Trim",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.56441,
+        -0.44743,
+        0.19266
+      ],
+      "bbox_before_max": [
+        0.56416,
+        0.54042,
+        0.33412
+      ],
+      "bbox_after_min": [
+        -0.56441,
+        -0.44743,
+        0.19266
+      ],
+      "bbox_after_max": [
+        0.56416,
+        0.54042,
+        0.33412
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "594853baa78557b8f8d430aaaa126999d9c8aa5b62ff8ae0eca382844be3e5d8",
+      "geometry_checksum_after": "594853baa78557b8f8d430aaaa126999d9c8aa5b62ff8ae0eca382844be3e5d8",
+      "geometry_unchanged": true,
+      "verts_before": 580,
+      "verts_after": 580,
+      "polys_before": 566,
+      "polys_after": 566,
+      "smooth_faces_before": 566,
+      "smooth_faces_after": 566,
+      "materials": [
+        "M_Cream"
+      ]
+    },
+    {
+      "name": "Eye_Highlight_Arc_L",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.2807,
+        -0.42786,
+        0.89967
+      ],
+      "bbox_before_max": [
+        -0.15461,
+        -0.41439,
+        0.95245
+      ],
+      "bbox_after_min": [
+        -0.2807,
+        -0.42786,
+        0.89967
+      ],
+      "bbox_after_max": [
+        -0.15461,
+        -0.41439,
+        0.95245
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "45df5baf4fdce7139c57571e1ad364aeb9af3cff8f259df9cdfaa249852cdff9",
+      "geometry_checksum_after": "45df5baf4fdce7139c57571e1ad364aeb9af3cff8f259df9cdfaa249852cdff9",
+      "geometry_unchanged": true,
+      "verts_before": 60,
+      "verts_after": 60,
+      "polys_before": 58,
+      "polys_after": 58,
+      "smooth_faces_before": 0,
+      "smooth_faces_after": 0,
+      "materials": [
+        "M_White"
+      ]
+    },
+    {
+      "name": "Eye_Highlight_Arc_R",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        0.15295,
+        -0.43942,
+        0.90452
+      ],
+      "bbox_before_max": [
+        0.27904,
+        -0.42595,
+        0.9573
+      ],
+      "bbox_after_min": [
+        0.15295,
+        -0.43942,
+        0.90452
+      ],
+      "bbox_after_max": [
+        0.27904,
+        -0.42595,
+        0.9573
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "f9e56d9b56ab50c18595309c93df28964d3dd48618f1951776fdafe09a5dd706",
+      "geometry_checksum_after": "f9e56d9b56ab50c18595309c93df28964d3dd48618f1951776fdafe09a5dd706",
+      "geometry_unchanged": true,
+      "verts_before": 60,
+      "verts_after": 60,
+      "polys_before": 58,
+      "polys_after": 58,
+      "smooth_faces_before": 0,
+      "smooth_faces_after": 0,
+      "materials": [
+        "M_White"
+      ]
+    },
+    {
+      "name": "Eye_Highlight_Large_L",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.2764,
+        -0.45716,
+        1.0277
+      ],
+      "bbox_before_max": [
+        -0.2236,
+        -0.44308,
+        1.1023
+      ],
+      "bbox_after_min": [
+        -0.2764,
+        -0.45716,
+        1.0277
+      ],
+      "bbox_after_max": [
+        -0.2236,
+        -0.44308,
+        1.1023
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "101a5c61ab1d75bb76168e8369eb1f0e5b5d24cf4fa087ae7d5ee01caf848f14",
+      "geometry_checksum_after": "101a5c61ab1d75bb76168e8369eb1f0e5b5d24cf4fa087ae7d5ee01caf848f14",
+      "geometry_unchanged": true,
+      "verts_before": 2498,
+      "verts_after": 2498,
+      "polys_before": 2496,
+      "polys_after": 2496,
+      "smooth_faces_before": 2496,
+      "smooth_faces_after": 2496,
+      "materials": [
+        "M_White"
+      ]
+    },
+    {
+      "name": "Eye_Highlight_Large_R",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        0.1636,
+        -0.45716,
+        1.0277
+      ],
+      "bbox_before_max": [
+        0.2164,
+        -0.44308,
+        1.1023
+      ],
+      "bbox_after_min": [
+        0.1636,
+        -0.45716,
+        1.0277
+      ],
+      "bbox_after_max": [
+        0.2164,
+        -0.44308,
+        1.1023
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "5306b9bf985a087f6eb0b3d9651afdd0e798e0426fb815947dd3f28f7693cda6",
+      "geometry_checksum_after": "5306b9bf985a087f6eb0b3d9651afdd0e798e0426fb815947dd3f28f7693cda6",
+      "geometry_unchanged": true,
+      "verts_before": 2498,
+      "verts_after": 2498,
+      "polys_before": 2496,
+      "polys_after": 2496,
+      "smooth_faces_before": 2496,
+      "smooth_faces_after": 2496,
+      "materials": [
+        "M_White"
+      ]
+    },
+    {
+      "name": "Eye_Highlight_Small_L",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.19908,
+        -0.46421,
+        0.95724
+      ],
+      "bbox_before_max": [
+        -0.17092,
+        -0.45365,
+        0.99276
+      ],
+      "bbox_after_min": [
+        -0.19908,
+        -0.46421,
+        0.95724
+      ],
+      "bbox_after_max": [
+        -0.17092,
+        -0.45365,
+        0.99276
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "9593e7914d98a9cb4891cee2a19842c82f668e998a6f041381c446700fcacacb",
+      "geometry_checksum_after": "9593e7914d98a9cb4891cee2a19842c82f668e998a6f041381c446700fcacacb",
+      "geometry_unchanged": true,
+      "verts_before": 2498,
+      "verts_after": 2498,
+      "polys_before": 2496,
+      "polys_after": 2496,
+      "smooth_faces_before": 2496,
+      "smooth_faces_after": 2496,
+      "materials": [
+        "M_White"
+      ]
+    },
+    {
+      "name": "Eye_Highlight_Small_R",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        0.24092,
+        -0.46421,
+        0.95724
+      ],
+      "bbox_before_max": [
+        0.26908,
+        -0.45365,
+        0.99276
+      ],
+      "bbox_after_min": [
+        0.24092,
+        -0.46421,
+        0.95724
+      ],
+      "bbox_after_max": [
+        0.26908,
+        -0.45365,
+        0.99276
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "704e53c7aff8b7208fbef9c44e74f75e778a49aeae1fda8a4633f3f4c9a3482c",
+      "geometry_checksum_after": "704e53c7aff8b7208fbef9c44e74f75e778a49aeae1fda8a4633f3f4c9a3482c",
+      "geometry_unchanged": true,
+      "verts_before": 2498,
+      "verts_after": 2498,
+      "polys_before": 2496,
+      "polys_after": 2496,
+      "smooth_faces_before": 2496,
+      "smooth_faces_after": 2496,
+      "materials": [
+        "M_White"
+      ]
+    },
+    {
+      "name": "Eye_L",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.29481,
+        -0.46461,
+        0.90455
+      ],
+      "bbox_before_max": [
+        -0.14519,
+        -0.38539,
+        1.13545
+      ],
+      "bbox_after_min": [
+        -0.29481,
+        -0.46461,
+        0.90455
+      ],
+      "bbox_after_max": [
+        -0.14519,
+        -0.38539,
+        1.13545
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "053720819afe6a56bcb60775aee406a71474e786b33418ce85a398926afc0489",
+      "geometry_checksum_after": "053720819afe6a56bcb60775aee406a71474e786b33418ce85a398926afc0489",
+      "geometry_unchanged": true,
+      "verts_before": 9986,
+      "verts_after": 9986,
+      "polys_before": 9984,
+      "polys_after": 9984,
+      "smooth_faces_before": 9984,
+      "smooth_faces_after": 9984,
+      "materials": [
+        "M_EyeBrown"
+      ]
+    },
+    {
+      "name": "Eye_R",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        0.14519,
+        -0.46461,
+        0.90455
+      ],
+      "bbox_before_max": [
+        0.29481,
+        -0.38539,
+        1.13545
+      ],
+      "bbox_after_min": [
+        0.14519,
+        -0.46461,
+        0.90455
+      ],
+      "bbox_after_max": [
+        0.29481,
+        -0.38539,
+        1.13545
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "ac5a5a2f4d748f46edfb022f1c7eb50c169fea544389d2c2ef359b2dde19cc3d",
+      "geometry_checksum_after": "ac5a5a2f4d748f46edfb022f1c7eb50c169fea544389d2c2ef359b2dde19cc3d",
+      "geometry_unchanged": true,
+      "verts_before": 9986,
+      "verts_after": 9986,
+      "polys_before": 9984,
+      "polys_after": 9984,
+      "smooth_faces_before": 9984,
+      "smooth_faces_after": 9984,
+      "materials": [
+        "M_EyeBrown"
+      ]
+    },
+    {
+      "name": "Hat_Bump",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.52337,
+        -0.09643,
+        1.30814
+      ],
+      "bbox_before_max": [
+        -0.3661,
+        0.06085,
+        1.46775
+      ],
+      "bbox_after_min": [
+        -0.52337,
+        -0.09643,
+        1.30814
+      ],
+      "bbox_after_max": [
+        -0.3661,
+        0.06085,
+        1.46775
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "3e784f021dea6175849b4bddca51b07f610676a9e093b38bf3c3153e71403067",
+      "geometry_checksum_after": "3e784f021dea6175849b4bddca51b07f610676a9e093b38bf3c3153e71403067",
+      "geometry_unchanged": true,
+      "verts_before": 1490,
+      "verts_after": 1490,
+      "polys_before": 1488,
+      "polys_after": 1488,
+      "smooth_faces_before": 1488,
+      "smooth_faces_after": 1488,
+      "materials": [
+        "M_Red"
+      ]
+    },
+    {
+      "name": "Hat_Bump_Curl",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.65772,
+        -0.05603,
+        1.32354
+      ],
+      "bbox_before_max": [
+        -0.41954,
+        0.02045,
+        1.48842
+      ],
+      "bbox_after_min": [
+        -0.65772,
+        -0.05603,
+        1.32354
+      ],
+      "bbox_after_max": [
+        -0.41954,
+        0.02045,
+        1.48842
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "c23ab3a627bb8812a824078aa64946ec68de656f877406e6f562304de1f1d9f4",
+      "geometry_checksum_after": "c23ab3a627bb8812a824078aa64946ec68de656f877406e6f562304de1f1d9f4",
+      "geometry_unchanged": true,
+      "verts_before": 5870,
+      "verts_after": 5870,
+      "polys_before": 5820,
+      "polys_after": 5820,
+      "smooth_faces_before": 5820,
+      "smooth_faces_after": 5820,
+      "materials": [
+        "M_Red"
+      ]
+    },
+    {
+      "name": "Hat_Cap",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.75067,
+        -0.75387,
+        1.16793
+      ],
+      "bbox_before_max": [
+        0.79555,
+        0.78891,
+        1.85652
+      ],
+      "bbox_after_min": [
+        -0.75067,
+        -0.75387,
+        1.16793
+      ],
+      "bbox_after_max": [
+        0.79555,
+        0.78891,
+        1.85652
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "9278b80ed69c4ab0acf429e2ae044927f7489f9e2cf633132a4f7f8549fbc8a4",
+      "geometry_checksum_after": "9278b80ed69c4ab0acf429e2ae044927f7489f9e2cf633132a4f7f8549fbc8a4",
+      "geometry_unchanged": true,
+      "verts_before": 8402,
+      "verts_after": 8402,
+      "polys_before": 8400,
+      "polys_after": 8400,
+      "smooth_faces_before": 8400,
+      "smooth_faces_after": 8400,
+      "materials": [
+        "M_Red"
+      ]
+    },
+    {
+      "name": "Hat_Curl",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.10261,
+        -0.08851,
+        1.74504
+      ],
+      "bbox_before_max": [
+        0.10261,
+        0.55389,
+        2.1255
+      ],
+      "bbox_after_min": [
+        -0.10261,
+        -0.08851,
+        1.74504
+      ],
+      "bbox_after_max": [
+        0.10261,
+        0.55389,
+        2.1255
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "fccebb8a3ba0a2da7e4cca8f3b1a66f60f6d30db4ea445abecd1eac46e05570b",
+      "geometry_checksum_after": "fccebb8a3ba0a2da7e4cca8f3b1a66f60f6d30db4ea445abecd1eac46e05570b",
+      "geometry_unchanged": true,
+      "verts_before": 9326,
+      "verts_after": 9326,
+      "polys_before": 9276,
+      "polys_after": 9276,
+      "smooth_faces_before": 9276,
+      "smooth_faces_after": 9276,
+      "materials": [
+        "M_Red"
+      ]
+    },
+    {
+      "name": "Hat_Front_Patch",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.15172,
+        -0.75353,
+        1.18184
+      ],
+      "bbox_before_max": [
+        0.15116,
+        -0.52842,
+        1.31886
+      ],
+      "bbox_after_min": [
+        -0.15172,
+        -0.74802,
+        1.18594
+      ],
+      "bbox_after_max": [
+        0.15116,
+        -0.53405,
+        1.31759
+      ],
+      "bbox_delta_max": 0.005633,
+      "max_vertex_displacement": 1.33e-07,
+      "geometry_checksum_before": "632256423a221a3534490d51e74b7e2ee0d882761002d4cdec61f240546b2b2a",
+      "geometry_checksum_after": "632256423a221a3534490d51e74b7e2ee0d882761002d4cdec61f240546b2b2a",
+      "geometry_unchanged": true,
+      "verts_before": 32,
+      "verts_after": 32,
+      "polys_before": 45,
+      "polys_after": 45,
+      "smooth_faces_before": 45,
+      "smooth_faces_after": 45,
+      "materials": [
+        "M_Cream"
+      ]
+    },
+    {
+      "name": "Hat_Rim",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.80316,
+        -0.80648,
+        1.13358
+      ],
+      "bbox_before_max": [
+        0.84958,
+        0.84274,
+        1.29987
+      ],
+      "bbox_after_min": [
+        -0.80316,
+        -0.80648,
+        1.13358
+      ],
+      "bbox_after_max": [
+        0.84958,
+        0.84274,
+        1.29987
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "9b2d1317e8f00b6c825ed07d6b1b85894a2155014b4a1dd5482d4cd1a0c7d376",
+      "geometry_checksum_after": "9b2d1317e8f00b6c825ed07d6b1b85894a2155014b4a1dd5482d4cd1a0c7d376",
+      "geometry_unchanged": true,
+      "verts_before": 1920,
+      "verts_after": 1920,
+      "polys_before": 1920,
+      "polys_after": 1920,
+      "smooth_faces_before": 1920,
+      "smooth_faces_after": 1920,
+      "materials": [
+        "M_Cream"
+      ]
+    },
+    {
+      "name": "Hat_Spot_Large",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.11489,
+        -0.50113,
+        1.34936
+      ],
+      "bbox_before_max": [
+        0.11503,
+        -0.28794,
+        1.57304
+      ],
+      "bbox_after_min": [
+        -0.11489,
+        -0.49372,
+        1.35243
+      ],
+      "bbox_after_max": [
+        0.11503,
+        -0.29812,
+        1.57292
+      ],
+      "bbox_delta_max": 0.010176,
+      "max_vertex_displacement": 1.19e-07,
+      "geometry_checksum_before": "0cacdc72e1068dd10f4ac9a7072acd409c7bf7bc16ea3da6270b0d21b993d354",
+      "geometry_checksum_after": "0cacdc72e1068dd10f4ac9a7072acd409c7bf7bc16ea3da6270b0d21b993d354",
+      "geometry_unchanged": true,
+      "verts_before": 50,
+      "verts_after": 50,
+      "polys_before": 72,
+      "polys_after": 72,
+      "smooth_faces_before": 72,
+      "smooth_faces_after": 72,
+      "materials": [
+        "M_Cream"
+      ]
+    },
+    {
+      "name": "Hat_Spot_Medium",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        0.10223,
+        -0.30789,
+        1.5129
+      ],
+      "bbox_before_max": [
+        0.30777,
+        -0.10235,
+        1.68291
+      ],
+      "bbox_after_min": [
+        0.13206,
+        -0.27797,
+        1.51914
+      ],
+      "bbox_after_max": [
+        0.27717,
+        -0.13189,
+        1.68222
+      ],
+      "bbox_delta_max": 0.030603,
+      "max_vertex_displacement": 3e-08,
+      "geometry_checksum_before": "31c9c5479250abd9d2d8fc769327acd49a42e8fcf3e03a0250ec9032cf691048",
+      "geometry_checksum_after": "31c9c5479250abd9d2d8fc769327acd49a42e8fcf3e03a0250ec9032cf691048",
+      "geometry_unchanged": true,
+      "verts_before": 50,
+      "verts_after": 50,
+      "polys_before": 72,
+      "polys_after": 72,
+      "smooth_faces_before": 72,
+      "smooth_faces_after": 72,
+      "materials": [
+        "M_Cream"
+      ]
+    },
+    {
+      "name": "Hat_Spot_Small",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.4532,
+        -0.45334,
+        1.30407
+      ],
+      "bbox_before_max": [
+        -0.28961,
+        -0.28974,
+        1.4096
+      ],
+      "bbox_after_min": [
+        -0.42905,
+        -0.42916,
+        1.31226
+      ],
+      "bbox_after_max": [
+        -0.31345,
+        -0.31347,
+        1.40366
+      ],
+      "bbox_delta_max": 0.024175,
+      "max_vertex_displacement": 1.19e-07,
+      "geometry_checksum_before": "fb75c09d0aff0f791af114a20142cba883781f8f6f1241c4ced7ce11d21d52df",
+      "geometry_checksum_after": "5c7825c1cd37c95928a54a4f419ae50e4ed1f250cba2cbb540e9ef91a6314235",
+      "geometry_unchanged": true,
+      "verts_before": 50,
+      "verts_after": 50,
+      "polys_before": 72,
+      "polys_after": 72,
+      "smooth_faces_before": 72,
+      "smooth_faces_after": 72,
+      "materials": [
+        "M_Cream"
+      ]
+    },
+    {
+      "name": "Head",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.48703,
+        -0.48703,
+        0.641
+      ],
+      "bbox_before_max": [
+        0.48703,
+        0.48703,
+        1.619
+      ],
+      "bbox_after_min": [
+        -0.48703,
+        -0.48703,
+        0.641
+      ],
+      "bbox_after_max": [
+        0.48703,
+        0.48703,
+        1.619
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "ec0865d651af30a52205e11fa5b77f2cc1fe5d23bfb11b48077b4373643db527",
+      "geometry_checksum_after": "ec0865d651af30a52205e11fa5b77f2cc1fe5d23bfb11b48077b4373643db527",
+      "geometry_unchanged": true,
+      "verts_before": 24194,
+      "verts_after": 24194,
+      "polys_before": 24192,
+      "polys_after": 24192,
+      "smooth_faces_before": 24192,
+      "smooth_faces_after": 24192,
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "Leg_L",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        -0.25442,
+        -0.18965,
+        0.09445
+      ],
+      "bbox_before_max": [
+        -0.02558,
+        0.1096,
+        0.39209
+      ],
+      "bbox_after_min": [
+        -0.25442,
+        -0.18965,
+        0.09445
+      ],
+      "bbox_after_max": [
+        -0.02558,
+        0.1096,
+        0.39209
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "a433bcb09489ad037c115c939df5a5198e7994823ef47f30e67e4908d77e8c5e",
+      "geometry_checksum_after": "a433bcb09489ad037c115c939df5a5198e7994823ef47f30e67e4908d77e8c5e",
+      "geometry_unchanged": true,
+      "verts_before": 4996,
+      "verts_after": 4996,
+      "polys_before": 4992,
+      "polys_after": 4992,
+      "smooth_faces_before": 4992,
+      "smooth_faces_after": 4992,
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "Leg_R",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_before_min": [
+        0.02558,
+        -0.18965,
+        0.09445
+      ],
+      "bbox_before_max": [
+        0.25442,
+        0.1096,
+        0.39209
+      ],
+      "bbox_after_min": [
+        0.02558,
+        -0.18965,
+        0.09445
+      ],
+      "bbox_after_max": [
+        0.25442,
+        0.1096,
+        0.39209
+      ],
+      "bbox_delta_max": 0.0,
+      "max_vertex_displacement": 0.0,
+      "geometry_checksum_before": "20687f61d51c2bdd3b329f293caaac2bf2d45ceff63c66453d5d33e71b0d3bf9",
+      "geometry_checksum_after": "20687f61d51c2bdd3b329f293caaac2bf2d45ceff63c66453d5d33e71b0d3bf9",
+      "geometry_unchanged": true,
+      "verts_before": 4996,
+      "verts_after": 4996,
+      "polys_before": 4992,
+      "polys_after": 4992,
+      "smooth_faces_before": 4992,
+      "smooth_faces_after": 4992,
+      "materials": [
+        "M_Skin"
+      ]
+    }
+  ],
+  "warnings": []
+}

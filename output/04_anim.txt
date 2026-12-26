@@ -1,0 +1,25 @@
+Building actions at 24 fps
+  action Idle: 25 curves, range 1-61
+  action Walk: 34 curves, range 1-25
+  action Run: 37 curves, range 1-17
+  action Jump: 44 curves, range 1-30
+  action Wave: 39 curves, range 1-40
+Validating actions
+  validate Idle: {'action': 'Idle', 'frames': [1, 61], 'loop': True, 'loop_matrix_error': 0.0, 'cap_outer_inside_max': 0, 'cap_bad_frames': [], 'foot_min_z': 0.0905, 'foot_min_frame': 16, 'foot_max_of_frame_min_z': 0.1015}
+  validate Walk: {'action': 'Walk', 'frames': [1, 25], 'loop': True, 'loop_matrix_error': 0.0, 'cap_outer_inside_max': 0, 'cap_bad_frames': [], 'foot_min_z': 0.0911, 'foot_min_frame': 15, 'foot_max_of_frame_min_z': 0.098}
+  validate Run: {'action': 'Run', 'frames': [1, 17], 'loop': True, 'loop_matrix_error': 0.0, 'cap_outer_inside_max': 0, 'cap_bad_frames': [], 'foot_min_z': 0.0905, 'foot_min_frame': 1, 'foot_max_of_frame_min_z': 0.1408}
+  validate Jump: {'action': 'Jump', 'frames': [1, 30], 'loop': False, 'loop_matrix_error': None, 'cap_outer_inside_max': 0, 'cap_bad_frames': [], 'foot_min_z': 0.0918, 'foot_min_frame': 5, 'foot_max_of_frame_min_z': 0.464}
+  validate Wave: {'action': 'Wave', 'frames': [1, 40], 'loop': False, 'loop_matrix_error': None, 'cap_outer_inside_max': 0, 'cap_bad_frames': [], 'foot_min_z': 0.0945, 'foot_min_frame': 1, 'foot_max_of_frame_min_z': 0.1036}
+Preview: 480x480, BLENDER_EEVEE, 24 fps, PNG -> ffmpeg
+Rendering previews
+  encoded Idle.mp4 (60 frames) + poster
+  encoded Walk.mp4 (24 frames) + poster
+  encoded Run.mp4 (16 frames) + poster
+  encoded Jump.mp4 (30 frames) + poster
+  encoded Wave.mp4 (40 frames) + poster
+  NLA track Idle: strip 1-60, mute=False
+  NLA track Walk: strip 1-24, mute=True
+  NLA track Run: strip 1-16, mute=True
+  NLA track Jump: strip 1-30, mute=True
+  NLA track Wave: strip 1-40, mute=True
+Saved: /Users/yonan/Downloads/chibi_mushroom_rig/output/04_animated.blend

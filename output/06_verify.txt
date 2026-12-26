@@ -1,0 +1,7 @@
+Source: /Users/yonan/Downloads/Chibi mushroom.blend (4325167 bytes) sha256=507f1ae1fc7f1b87...
+Rig: 38 bones, 20 deform, 18 custom shapes, cap clamp {'name': 'Cap_Tilt_Safety', 'limit_x': [-0.1396, 0.1396], 'limit_z': [-0.1396, 0.1396]}
+Weights: 35 meshes, 132130 verts, unweighted=0, missing modifiers=[]
+Shape keys: 11 meshes, 54 drivers
+Actions: ['Idle', 'Walk', 'Run', 'Jump', 'Wave'], NLA tracks=5, fps=24
+GLB: 12.22 MB, 5 animations, 35 meshes, 1 skin
+Files: {'Chibi_mushroom_rigged.blend': 5563007, 'Chibi_mushroom.glb': 12812676, '03_rigged.blend': 5553468, '04_animated.blend': 5561898, 'preview/Idle.mp4': 67689, 'preview/Walk.mp4': 47668, 'preview/Run.mp4': 37295, 'preview/Jump.mp4': 94650, 'preview/Wave.mp4': 65515}

@@ -1,0 +1,44 @@
+Armature created: 38 bones (20 deform)
+Custom shapes assigned to 18 controllers
+Face controls created: blink, happy, sad, angry, mouth_open, mouth_o, surprised
+Mouth mesh created at [-0.0, -0.43128, 0.88706] normal=[0.0, -0.87127, -0.4908]
+Skinning:
+  auto weights Body: {'missing_filled': 0, 'max_influences': 4, 'min_total_before': 0.970386, 'max_total_before': 1.000001, 'groups': ['hips', 'spine_01', 'spine_02', 'chest']}
+  auto weights Cape: {'missing_filled': 0, 'max_influences': 3, 'min_total_before': 0.957855, 'max_total_before': 1.0, 'groups': ['chest', 'cape_01', 'cape_02']}
+  cape side weights: {'missing_filled': 0, 'groups': ['chest', 'cape_01', 'cape_02', 'cape_side.L', 'cape_side.R']}
+Rigid weights assigned to 32 meshes
+  hem trim side weights: {'missing_filled': 0, 'groups': ['cape_02', 'cape_side.L', 'cape_side.R']}
+Shape keys/drivers built:
+  Eye_L: ['blink', 'happy', 'sad', 'angry', 'surprised']
+  Eye_R: ['blink', 'happy', 'sad', 'angry', 'surprised']
+  Eye_Highlight_Arc_L: ['blink', 'happy', 'sad', 'angry', 'surprised']
+  Eye_Highlight_Arc_R: ['blink', 'happy', 'sad', 'angry', 'surprised']
+  Eye_Highlight_Large_L: ['blink', 'happy', 'sad', 'angry', 'surprised']
+  Eye_Highlight_Large_R: ['blink', 'happy', 'sad', 'angry', 'surprised']
+  Eye_Highlight_Small_L: ['blink', 'happy', 'sad', 'angry', 'surprised']
+  Eye_Highlight_Small_R: ['blink', 'happy', 'sad', 'angry', 'surprised']
+  Blush_L: ['happy', 'sad', 'angry', 'surprised']
+  Blush_R: ['happy', 'sad', 'angry', 'surprised']
+  Mouth: ['happy', 'sad', 'angry', 'mouth_open', 'mouth_o', 'surprised']
+Cap/head collision (inside vertex counts):
+  {'angle_x': 0, 'angle_z': 0.0, 'inside': 2110, 'outer_inside': 0, 'min_signed': -0.298135}
+  {'angle_x': 2, 'angle_z': 0.0, 'inside': 2115, 'outer_inside': 0, 'min_signed': -0.299702}
+  {'angle_x': 4, 'angle_z': 0.0, 'inside': 2120, 'outer_inside': 0, 'min_signed': -0.301213}
+  {'angle_x': 6, 'angle_z': 0.0, 'inside': 2150, 'outer_inside': 0, 'min_signed': -0.303127}
+  {'angle_x': 8, 'angle_z': 0.0, 'inside': 2257, 'outer_inside': 0, 'min_signed': -0.305643}
+  {'angle_x': 10, 'angle_z': 0.0, 'inside': 2376, 'outer_inside': 0, 'min_signed': -0.307803}
+  {'angle_x': 0.0, 'angle_z': 0, 'inside': 2110, 'outer_inside': 0, 'min_signed': -0.298135}
+  {'angle_x': 0.0, 'angle_z': 2, 'inside': 2223, 'outer_inside': 0, 'min_signed': -0.299702}
+  {'angle_x': 0.0, 'angle_z': 4, 'inside': 2322, 'outer_inside': 0, 'min_signed': -0.301214}
+  {'angle_x': 0.0, 'angle_z': 6, 'inside': 2519, 'outer_inside': 0, 'min_signed': -0.303127}
+  {'angle_x': 0.0, 'angle_z': 8, 'inside': 2853, 'outer_inside': 0, 'min_signed': -0.305643}
+  {'angle_x': 0.0, 'angle_z': 10, 'inside': 3157, 'outer_inside': 0, 'min_signed': -0.307802}
+Added cap tilt safety limit: +/-8 degrees local X/Z
+Weight audit: 35 meshes, 0 problems
+Render engine: BLENDER_EEVEE
+Rendered: /Users/yonan/Downloads/chibi_mushroom_rig/output/rig_rest_front.png
+Rendered: /Users/yonan/Downloads/chibi_mushroom_rig/output/rig_rest_34.png
+Rendered: /Users/yonan/Downloads/chibi_mushroom_rig/output/rig_rest_side.png
+Rendered: /Users/yonan/Downloads/chibi_mushroom_rig/output/rig_pose_test.png
+Rendered: /Users/yonan/Downloads/chibi_mushroom_rig/output/rig_arm_test.png
+Saved: /Users/yonan/Downloads/chibi_mushroom_rig/output/03_rigged.blend

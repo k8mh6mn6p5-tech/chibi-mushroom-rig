@@ -1,0 +1,13 @@
+Saved final blend: /Users/yonan/Downloads/chibi_mushroom_rig/output/Chibi_mushroom_rigged.blend
+Exporting 35 skinned meshes + armature
+Exported GLB: /Users/yonan/Downloads/chibi_mushroom_rig/output/Chibi_mushroom.glb (12.22 MB)
+GLB contents:
+  glb_version: 2
+  glb_bytes: 12812676
+  nodes: 74
+  meshes: 35
+  skins: 1
+  materials: 8
+  animations: [{'name': 'Idle', 'channels': 125, 'paths': {'translation': 38, 'rotation': 38, 'scale': 38, 'weights': 11}}, {'name': 'Jump', 'channels': 125, 'paths': {'translation': 38, 'rotation': 38, 'scale': 38, 'weights': 11}}, {'name': 'Run', 'channels': 125, 'paths': {'translation': 38, 'rotation': 38, 'scale': 38, 'weights': 11}}, {'name': 'Walk', 'channels': 125, 'paths': {'translation': 38, 'rotation': 38, 'scale': 38, 'weights': 11}}, {'name': 'Wave', 'channels': 125, 'paths': {'translation': 38, 'rotation': 38, 'scale': 38, 'weights': 11}}]
+  morph_targets: 54
+  extensions: ['KHR_materials_specular']

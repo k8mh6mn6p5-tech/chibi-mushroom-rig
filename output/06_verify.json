@@ -1,0 +1,374 @@
+{
+  "source": {
+    "path": "/Users/yonan/Downloads/Chibi mushroom.blend",
+    "bytes": 4325167,
+    "mtime": 1795178698.495006,
+    "sha256": "507f1ae1fc7f1b877ca3f207f4b7fb9ed3f5ff0df658a681b595177b71073dcf",
+    "note": "source is never written by the pipeline"
+  },
+  "rig": {
+    "armature": "ARM_ChibiMushroom",
+    "bones": 38,
+    "deform_bones": 20,
+    "controllers": 18,
+    "def_collection_hidden": true,
+    "ctrl_collection_visible": true,
+    "wgt_collection_hidden": true,
+    "custom_shapes": 18,
+    "cap_constraint": {
+      "name": "Cap_Tilt_Safety",
+      "limit_x": [
+        -0.1396,
+        0.1396
+      ],
+      "limit_z": [
+        -0.1396,
+        0.1396
+      ]
+    },
+    "face_props": [
+      {
+        "name": "blink",
+        "value": 0.0
+      },
+      {
+        "name": "happy",
+        "value": 0.0
+      },
+      {
+        "name": "sad",
+        "value": 0.0
+      },
+      {
+        "name": "angry",
+        "value": 0.0
+      },
+      {
+        "name": "mouth_open",
+        "value": 0.0
+      },
+      {
+        "name": "mouth_o",
+        "value": 0.0
+      },
+      {
+        "name": "surprised",
+        "value": 0.0
+      }
+    ]
+  },
+  "weights": {
+    "skinned_meshes": 35,
+    "total_vertices": 132130,
+    "unweighted_vertices": 0,
+    "meshes_missing_modifier": []
+  },
+  "shape_keys": {
+    "meshes": {
+      "Blush_L": [
+        "Basis",
+        "happy",
+        "sad",
+        "angry",
+        "surprised"
+      ],
+      "Blush_R": [
+        "Basis",
+        "happy",
+        "sad",
+        "angry",
+        "surprised"
+      ],
+      "Eye_Highlight_Arc_L": [
+        "Basis",
+        "blink",
+        "happy",
+        "sad",
+        "angry",
+        "surprised"
+      ],
+      "Eye_Highlight_Arc_R": [
+        "Basis",
+        "blink",
+        "happy",
+        "sad",
+        "angry",
+        "surprised"
+      ],
+      "Eye_Highlight_Large_L": [
+        "Basis",
+        "blink",
+        "happy",
+        "sad",
+        "angry",
+        "surprised"
+      ],
+      "Eye_Highlight_Large_R": [
+        "Basis",
+        "blink",
+        "happy",
+        "sad",
+        "angry",
+        "surprised"
+      ],
+      "Eye_Highlight_Small_L": [
+        "Basis",
+        "blink",
+        "happy",
+        "sad",
+        "angry",
+        "surprised"
+      ],
+      "Eye_Highlight_Small_R": [
+        "Basis",
+        "blink",
+        "happy",
+        "sad",
+        "angry",
+        "surprised"
+      ],
+      "Eye_L": [
+        "Basis",
+        "blink",
+        "happy",
+        "sad",
+        "angry",
+        "surprised"
+      ],
+      "Eye_R": [
+        "Basis",
+        "blink",
+        "happy",
+        "sad",
+        "angry",
+        "surprised"
+      ],
+      "Mouth": [
+        "Basis",
+        "happy",
+        "sad",
+        "angry",
+        "mouth_open",
+        "mouth_o",
+        "surprised"
+      ]
+    },
+    "driver_count": 54
+  },
+  "actions": {
+    "actions": [
+      {
+        "name": "Idle",
+        "exists": true,
+        "fake_user": true,
+        "range": [
+          1.0,
+          61.0
+        ]
+      },
+      {
+        "name": "Walk",
+        "exists": true,
+        "fake_user": true,
+        "range": [
+          1.0,
+          25.0
+        ]
+      },
+      {
+        "name": "Run",
+        "exists": true,
+        "fake_user": true,
+        "range": [
+          1.0,
+          17.0
+        ]
+      },
+      {
+        "name": "Jump",
+        "exists": true,
+        "fake_user": true,
+        "range": [
+          1.0,
+          30.0
+        ]
+      },
+      {
+        "name": "Wave",
+        "exists": true,
+        "fake_user": true,
+        "range": [
+          1.0,
+          40.0
+        ]
+      }
+    ],
+    "nla": [
+      {
+        "name": "Idle",
+        "mute": false,
+        "strips": [
+          {
+            "name": "Idle",
+            "frames": [
+              1.0,
+              60.0
+            ],
+            "action_frames": [
+              1.0,
+              60.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Walk",
+        "mute": true,
+        "strips": [
+          {
+            "name": "Walk",
+            "frames": [
+              1.0,
+              24.0
+            ],
+            "action_frames": [
+              1.0,
+              24.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Run",
+        "mute": true,
+        "strips": [
+          {
+            "name": "Run",
+            "frames": [
+              1.0,
+              16.0
+            ],
+            "action_frames": [
+              1.0,
+              16.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jump",
+        "mute": true,
+        "strips": [
+          {
+            "name": "Jump",
+            "frames": [
+              1.0,
+              30.0
+            ],
+            "action_frames": [
+              1.0,
+              30.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Wave",
+        "mute": true,
+        "strips": [
+          {
+            "name": "Wave",
+            "frames": [
+              1.0,
+              40.0
+            ],
+            "action_frames": [
+              1.0,
+              40.0
+            ]
+          }
+        ]
+      }
+    ],
+    "active_action": null,
+    "fps": 24,
+    "scene_range": [
+      1,
+      60
+    ]
+  },
+  "glb": {
+    "path": "/Users/yonan/Downloads/chibi_mushroom_rig/output/Chibi_mushroom.glb",
+    "bytes": 12812676,
+    "version": 2,
+    "nodes": 74,
+    "meshes": 35,
+    "skins": 1,
+    "animations": [
+      {
+        "name": "Idle",
+        "channels": 125,
+        "paths": {
+          "translation": 38,
+          "rotation": 38,
+          "scale": 38,
+          "weights": 11
+        }
+      },
+      {
+        "name": "Jump",
+        "channels": 125,
+        "paths": {
+          "translation": 38,
+          "rotation": 38,
+          "scale": 38,
+          "weights": 11
+        }
+      },
+      {
+        "name": "Run",
+        "channels": 125,
+        "paths": {
+          "translation": 38,
+          "rotation": 38,
+          "scale": 38,
+          "weights": 11
+        }
+      },
+      {
+        "name": "Walk",
+        "channels": 125,
+        "paths": {
+          "translation": 38,
+          "rotation": 38,
+          "scale": 38,
+          "weights": 11
+        }
+      },
+      {
+        "name": "Wave",
+        "channels": 125,
+        "paths": {
+          "translation": 38,
+          "rotation": 38,
+          "scale": 38,
+          "weights": 11
+        }
+      }
+    ],
+    "extensions": [
+      "KHR_materials_specular"
+    ]
+  },
+  "files": {
+    "Chibi_mushroom_rigged.blend": 5563007,
+    "Chibi_mushroom.glb": 12812676,
+    "03_rigged.blend": 5553468,
+    "04_animated.blend": 5561898,
+    "preview/Idle.mp4": 67689,
+    "preview/Walk.mp4": 47668,
+    "preview/Run.mp4": 37295,
+    "preview/Jump.mp4": 94650,
+    "preview/Wave.mp4": 65515
+  }
+}

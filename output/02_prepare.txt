@@ -1,0 +1,56 @@
+Meshes found: 34
+unparented (keep transform): Bow_Button
+unparented (keep transform): Bow_Knot_L
+unparented (keep transform): Bow_Knot_R
+unparented (keep transform): Bow_Lobe_L
+unparented (keep transform): Bow_Lobe_R
+unparented (keep transform): Bow_Tail_L
+unparented (keep transform): Bow_Tail_R
+unparented (keep transform): Cape
+unparented (keep transform): Cape_Hem_Trim
+unparented (keep transform): Hat_Bump
+unparented (keep transform): Hat_Bump_Curl
+unparented (keep transform): Hat_Cap
+unparented (keep transform): Hat_Curl
+unparented (keep transform): Hat_Front_Patch
+unparented (keep transform): Hat_Rim
+unparented (keep transform): Hat_Spot_Large
+unparented (keep transform): Hat_Spot_Medium
+unparented (keep transform): Hat_Spot_Small
+Baked location + rotation + scale on all meshes (origins at world origin)
+Recalculated outward normals on all meshes (smooth/flat flags preserved)
+  Arm_L                      v=  1490 f=  1488 geom_ok=True bbox_delta=0.022754 smooth=1488/1488
+  Arm_R                      v=  1490 f=  1488 geom_ok=True bbox_delta=0.022754 smooth=1488/1488
+  Blush_L                    v=   666 f=   720 geom_ok=True bbox_delta=0.000000 smooth=720/720
+  Blush_R                    v=   666 f=   720 geom_ok=True bbox_delta=0.000000 smooth=720/720
+  Body                       v= 24194 f= 24192 geom_ok=True bbox_delta=0.000000 smooth=24192/24192
+  Bow_Button                 v=  1490 f=  1488 geom_ok=True bbox_delta=0.000000 smooth=1488/1488
+  Bow_Knot_L                 v=  1490 f=  1488 geom_ok=True bbox_delta=0.000000 smooth=1488/1488
+  Bow_Knot_R                 v=  1490 f=  1488 geom_ok=True bbox_delta=0.000000 smooth=1488/1488
+  Bow_Lobe_L                 v=  1490 f=  1488 geom_ok=True bbox_delta=0.015421 smooth=1488/1488
+  Bow_Lobe_R                 v=  1490 f=  1488 geom_ok=True bbox_delta=0.015421 smooth=1488/1488
+  Bow_Tail_L                 v=  1490 f=  1488 geom_ok=True bbox_delta=0.017277 smooth=1488/1488
+  Bow_Tail_R                 v=  1490 f=  1488 geom_ok=True bbox_delta=0.017277 smooth=1488/1488
+  Cape                       v=   672 f=   670 geom_ok=True bbox_delta=0.000000 smooth=670/670
+  Cape_Hem_Trim              v=   580 f=   566 geom_ok=True bbox_delta=0.000000 smooth=566/566
+  Eye_Highlight_Arc_L        v=    60 f=    58 geom_ok=True bbox_delta=0.000000 smooth=0/58
+  Eye_Highlight_Arc_R        v=    60 f=    58 geom_ok=True bbox_delta=0.000000 smooth=0/58
+  Eye_Highlight_Large_L      v=  2498 f=  2496 geom_ok=True bbox_delta=0.000000 smooth=2496/2496
+  Eye_Highlight_Large_R      v=  2498 f=  2496 geom_ok=True bbox_delta=0.000000 smooth=2496/2496
+  Eye_Highlight_Small_L      v=  2498 f=  2496 geom_ok=True bbox_delta=0.000000 smooth=2496/2496
+  Eye_Highlight_Small_R      v=  2498 f=  2496 geom_ok=True bbox_delta=0.000000 smooth=2496/2496
+  Eye_L                      v=  9986 f=  9984 geom_ok=True bbox_delta=0.000000 smooth=9984/9984
+  Eye_R                      v=  9986 f=  9984 geom_ok=True bbox_delta=0.000000 smooth=9984/9984
+  Hat_Bump                   v=  1490 f=  1488 geom_ok=True bbox_delta=0.000000 smooth=1488/1488
+  Hat_Bump_Curl              v=  5870 f=  5820 geom_ok=True bbox_delta=0.000000 smooth=5820/5820
+  Hat_Cap                    v=  8402 f=  8400 geom_ok=True bbox_delta=0.000000 smooth=8400/8400
+  Hat_Curl                   v=  9326 f=  9276 geom_ok=True bbox_delta=0.000000 smooth=9276/9276
+  Hat_Front_Patch            v=    32 f=    45 geom_ok=True bbox_delta=0.005633 smooth=45/45
+  Hat_Rim                    v=  1920 f=  1920 geom_ok=True bbox_delta=0.000000 smooth=1920/1920
+  Hat_Spot_Large             v=    50 f=    72 geom_ok=True bbox_delta=0.010176 smooth=72/72
+  Hat_Spot_Medium            v=    50 f=    72 geom_ok=True bbox_delta=0.030603 smooth=72/72
+  Hat_Spot_Small             v=    50 f=    72 geom_ok=True bbox_delta=0.024175 smooth=72/72
+  Head                       v= 24194 f= 24192 geom_ok=True bbox_delta=0.000000 smooth=24192/24192
+  Leg_L                      v=  4996 f=  4992 geom_ok=True bbox_delta=0.000000 smooth=4992/4992
+  Leg_R                      v=  4996 f=  4992 geom_ok=True bbox_delta=0.000000 smooth=4992/4992
+Saved: /Users/yonan/Downloads/chibi_mushroom_rig/output/02_prepared.blend
